@@ -1,0 +1,8 @@
+Cher {USERNAME}!
+
+Votre compte expirera le {EXPIRY}
+
+Vous avez {DAYS} jour(s) pour renouveler votre compte.
+
+Cordialement,
+L'administrateur

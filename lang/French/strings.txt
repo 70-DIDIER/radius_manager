@@ -1,0 +1,554 @@
+//
+// Radius Manager string definitions file
+//
+// There must be a TAB character between token and strings
+//
+
+// links
+
+href_trafficreport			Rapport du trafic
+href_addcredits				Ajouter des cr&eacute;dits
+href_addmoney				Ajouter cr&eacute;dit
+href_postpaidbilling			Facturation postpaid 
+href_listinvoices			liste des factures
+href_chgsrv  				Service change
+href_listsrvhistory			Historique du service
+href_deluser				supprimer un utilisateur
+href_disconnuser                    	D&eacute;connecter
+href_listconn				Liste des connexions
+href_cancel				Annuler
+href_register_acc			Enregister un compte
+href_verify_acc				V&eacute;rifier un compte
+href_edit				Editer
+
+// strings
+
+str_pooltype_docsis			DOCSIS
+str_pooltype_radius			RADIUS
+str_none				Rien
+str_view				Afficher et imprimer la facture
+str_ref					Ref.
+str_unreg_user				Non enregistr&eacute;
+str_auto_renew				Renouvellement automatique
+str_regdisabled				L&#146enregistrement automatique est d&eacute;sactiv&eacute;
+str_emailsubjexpiry			Votre compte expirera bient&ocirc;t
+str_emailsubjrenewed			Votre compte a &eacute;t&eacute; renouvell&eacute; automatiquement
+str_emailsubjcantrenew			Un probl&eacute;me est survenu en renouvellant votre compte
+str_emailsubjsrvchg			Nouveau service est activ&eacute;
+str_emailsubjwelcome			Bienvenue nouveau utilisateur!
+str_emailsubjselfreg			Nouveau compte inscrit
+str_emailsubjiasreg			Nouveau compte IAS
+str_emailsubjactpsw			Activer votre nouveau mot de passe
+str_emailsubjnewpsw			Nouveau mot de passe activ&eacute;
+str_yymmdd				AAAA-MM-JJ
+str_yymmddhhmmss			AAAA-MM-JJ HH:MM:SS
+str_resetctr				AVERTISSEMENT!<br><br> les cr&eacute;dits du service courant seront perdus!
+str_finished				Fini
+str_completed				compl&eacute;t&eacute;
+str_cancelled				annul&eacute;
+str_paymode_cash			C
+str_paymode_transfer			T
+str_paymode_internal			I
+str_paymode_card			P
+str_paymode_online			O
+str_moneyadd				Ajout d&#146argent
+str_addmode				Le mode cr&eacute;dit suppl&eacute;mentaire est actif
+str_monthly_srv				Service mensuel
+str_fillupman_srv			Cr&eacute;dit
+str_fillupcard_srv			Recharge des cartes
+str_system				syst&egrave;me
+str_na					n/a
+str_notavail				Non disponible
+str_dynamic				dynamique
+str_hide				-
+str_datarate				kbit/s
+str_unlimited				illimit&eacute;
+str_next_page				>>
+str_prev_page				<<
+str_first_page				Premier
+str_last_page				D&eacute;rnier
+str_no_limit				pas de limite
+str_never_expires			jamais
+str_default_fullname			Nom d&#146utilisateur inconnu
+str_acc_disabled			d&eacute;sactiv&eacute;
+str_acc_expired				expir&eacute;
+str_acc_notverified			Non v&eacute;rifi&eacute;
+str_acc_active				Actif
+str_acc_limit				<-limite
+str_yes					Oui
+str_no					Non
+str_any					N&#146importe
+str_all					Tout
+str_all_postpaid			Tous les services post-pay&eacute;s
+str_never_seen				Jamais
+str_online				En ligne
+str_offline				Hors ligne
+str_unregged				Pr&eacute;pay&eacute; classique
+str_regged				Recharger
+str_acctype_regular			R&eacute;gulier
+str_acctype_maconly			Utilisateur MAC Hotspot 
+str_acctype_carduser			Carte pr&eacute;pay&eacute;
+str_acctype_aclmikrotik			Liste d&#146acc&egrave;s Mikrotik
+str_acctype_aclstaros			Liste d&#146acc&egrave;s StarOS 
+str_acctype_ias				Service d&#146acc&egrave;s instantan&eacute;
+str_acctype_docsis			DOCSIS
+str_expiremode_nminutes			minute(s) depuis l&#146activation de la carte
+str_expiremode_nhours			heure(s) depuis l&#146activation de la carte
+str_expiremode_ndays			jour(s) depuis l&#146activation de la carte
+str_expiremode_nmonths			mois depuis l&#146activation de la carte
+str_hours				Heures
+str_unknown_nas				NAS non connu
+str_selfreg				Self reg.
+str_exchg_rate				Taux d&#146&eacute;change:
+str_emailpreview			Envoyer un mail &egrave; l&#146administrateur
+str_emailreal				Envoi d&#146un mail &agrave;
+str_home				Retour &agrave; la page d&#146accueil
+str_done				Fait
+str_totals				TOTAUX:
+str_id					id
+str_pin					pin
+str_password				Mot de passe
+str_trfsumcsv1				Nom d&#146utilisateur
+str_trfsumcsv2				T&eacute;l&eacute;charger
+str_trfsumcsv3				T&eacute;l&eacute;verser
+str_trfsumcsv4				Total
+str_trfsumcsv5				Dur&eacute;e en ligne
+str_lstusrcsv1				Nom d&#146utilisateur
+str_lstusrcsv2				Service
+str_lstusrcsv3				Expiration
+str_lstusrcsv4				limite de t&eacute;l&eacute;chargement
+str_lstusrcsv5				limite de t&eacute;l&eacute;versement
+str_lstusrcsv6				limite totale
+str_lstusrcsv7				Limite dur&eacute;e de fonctionnement 
+str_lstusrcsv8				CPE IP
+str_lstusrcsv9				CM IP
+str_lstusrcsv10				CM MAC
+str_lstusrcsv11				Pr&eacute;nom
+str_lstusrcsv12				Nom
+str_lstusrcsv13				Soci&eacute;t&eacute;
+str_lstusrcsv14				Adresse
+str_lstusrcsv15				Ville
+str_lstusrcsv16				ZIP
+str_lstusrcsv17				Pays
+str_lstusrcsv18				Gouvernorat
+str_lstusrcsv19				t&eacute;l&eacute;phone
+str_lstusrcsv20				Portable
+str_lstusrcsv21				Email
+str_lstusrcsv22				Enregistr&eacute;
+str_lstusrcsv23				Commentaire
+str_lstusrfastcsv1			Nom d&#146utilisateur
+str_lstusrfastcsv2			Pr&eacute;nom
+str_lstusrfastcsv3			Nom
+str_lstusrfastcsv4			Adresse
+str_lstusrfastcsv5			Ville
+str_lstusrfastcsv6			Zip
+str_lstusrfastcsv7			Pays
+str_lstusrfastcsv8			Gouvernorat
+str_lstusrfastcsv9			T&eacute;l&eacute;phone
+str_lstusrfastcsv10			Portable
+str_lstusrfastcsv11			Email
+str_lstusrfastcsv12			Commentaire
+str_lstinvcsv1				Date
+str_lstinvcsv2				Num&eacute;ro de la facture
+str_lstinvcsv3				Type de facture
+str_lstinvcsv4				Description
+str_lstinvcsv5				Cr&eacute;e par
+str_lstinvcsv6				Client
+str_lstinvcsv7				Prix
+str_lstinvcsv8				Balance
+str_lstinvcsv9				Octets de t&eacute;l&eacute;chargement ajout&eacute;s
+str_lstinvcsv10				Octets de t&eacute;l&eacute;chargement disponibles
+str_lstinvcsv11				Octets de t&eacute;l&eacute;versement ajout&eacute;s
+str_lstinvcsv12				Octets de t&eacute;l&eacute;versement disponibles
+str_lstinvcsv13				Octets totaux ajout&eacute;s
+str_lstinvcsv14				Octets totaux disponibles
+str_lstinvcsv15				Dur&eacute;e ajout&eacute;e
+str_lstinvcsv16				Dur&eacute;e en ligne disponible
+str_lstinvcsv17				Jours ajout&eacute;s
+str_lstinvcsv18				Expiration
+str_lstinvcsv19				Commentaire
+str_lstinvcsv20				Pay&eacute;
+str_lstrflcard1				PIN
+str_lstrflcard2				S&eacute;ries
+str_lstrflcard3				Activ&eacute; par
+str_lstrflcard4				Activ&eacute; le
+str_lstrflcard5				Expiration
+str_lstrflcard6				Valeur brute de la carte
+str_lstrflcard7				G&eacute;n&eacute;r&eacute; le
+str_exportcsv				Export CSV
+str_found				Trouv&eacute;:
+str_gen_invoices			G&eacute;n&eacute;rer des factures pour les utilisateurs postpaid 
+str_combined_srv			Service Internet combin&eacute;
+str_printallinv				Imprimer des factures
+str_intsservice				Service Internet 
+str_running				OK
+str_not_running				<font color="#FF0000">NOT RUNNING!</font>
+str_availbalance			Balance disponible
+str_paypal_redir_ucp			CLIQUER ICI POUR COMPLETER LA TRANSACTION
+str_paypal_redir_ias			CLIQUER ICI POUR AVOIR LE CODE IAS 
+str_enabled				D&eacute;sactiv&eacute;
+
+// error messages
+
+err_invalid_actcode			Code d&#146activation invalide
+err_only_registered_email		Seulement votre adresse mail inscrite est accept&eacute;e
+err_only_registered_mobile		Seulement votre num&eacute;ro du portable inscrit est accept&eacute;
+err_no_groupname			Pas de nom de groupe est d&eacute;fini!
+err_nothing_to_print			Rien &agrave; imprimer!
+err_pdt					PDT a reçu une requête HTTP GET sans l&#146ID de la transaction
+err_paypal_unknown			Erreur PayPal inconnu!
+err_unknown				Erreur inconnu!
+err_raddb				/usr/local/etc/raddb n&#146est pas accessible!
+err_clientsconf				/usr/local/etc/raddb/clients.conf n&#146est pas accessible!
+err_overlapping_interval		Les intervalles sont chevauch&eacute;es!
+err_smsapi				SMS erreur API:
+err_nopaymentmethod			Pas de mode de paiement a &eacute;t&eacute; s&eacute;lectionn&eacute;!
+err_acceptterms				Vous devez accepter les termes et les conditions!
+err_no_remotehost			Pas de nom du h&ocirc;te distant ou IP d&eacute;fini!
+err_nodata				Pas de donn&eacute;es trouv&eacute;es!
+err_daily_dlquota_reached		le quota journalier de t&eacute;l&eacute;chargement est atteint!
+err_daily_ulquota_reached		le quota journalier de t&eacute;l&eacute;versement est atteint!
+err_daily_totalquota_reached		le quota journalier (download + upload) total est atteint!
+err_daily_timequota_reached		Le Quota de dur&eacute;e journali&egrave;re est atteint!
+err_incorrect_account_type		Type de compte incorrect!
+err_no_download_left			Limite de t&eacute;l&eacute;chargement est atteint!
+err_no_upload_left			Limite de t&eacute;l&eacute;versement est atteint!
+err_no_total_left			Limite (t&eacute;l&eacute;chargement + t&eacute;l&eacute;versement) totale est atteinte!
+err_no_time_left			Pas de dur&eacute;e en ligne!
+err_account_expired			Le compte est expir&eacute;!
+err_invalid_service			R&eacute;ference de service invalide!
+err_invalid_mac				Adresse MAC invalide!
+err_nas_not_allowed			Vous n&#146&ecirc;tes pas autoris&eacute; de se connecter &agrave; au NAS!
+err_conn_not_allowed			La connexion n&#146est pas autoris&eacute; maintenant!
+err_account_disabled			Le compte est d&eacute;sactiv&eacute;!
+err_account_not_verified		Impossible de connecter, le compte n&#146est pas v&eacute;rifi&eacute;!
+err_firstname_invalid			Pr&eacute;nom est invalide!
+err_lastname_invalid			Nom est invalide!
+err_address_invalid			Adresse est invalide!
+err_city_invalid			ville invalide
+err_zip_invalid				ZIP invalide!
+err_country_invalid			Pas de pays s&eacute;lectionn&eacute;!
+err_state_invalid			Pas de gouvernorat s&eacute;lectionn&eacute;!
+err_phone_invalid			Num&eacute;ro de t&eacute;l&eacute;phone peut contenir des nombres seulement!
+err_mobile_invalid			Num&eacute;ro de portable invalide!
+err_mobile_alreadyused			Num&eacute;ro de portable d&eacute;j&egrave; utilis&eacute;!
+err_no_phone				Pas de num&eacute;ro de t&eacute;l&eacute;phone saisi!
+err_no_mobile				Pas de num&eacute;ro de portable saisi!
+err_email_invalid			Pas d&#146adresse mail saisi!
+err_email_alreadyused			Adresse mail d&eacute;j&egrave; utilis&eacute;e!
+err_email_not_sent			Mail non envoy&eacute;!
+err_vatid_invalid			Pas VAT id saisi!
+err_sms_not_sent			SMS non envoy&eacute;!
+err_currency_not_supported		le syst&egrave;me de devise n&#146est pas support&eacute;!
+err_currency_not_usd			Le syst&egrave;me de devise par d&eacute;faut doit &ecirc;tre en USD pour accepter le paiemnt direct!
+err_invalid_interval			Intervalle invalide!
+err_invalid_pool			IP pool invalide!
+err_pool_overlaps			Le Pool donn&eacute; se chevauche avec un pool existant!
+err_pool_assigned			Error deleting assigned pool!
+err_no_poolname				No pool name entered!
+err_no_cmtsname				Pas de nom CMTS saisi!
+err_no_community			Pas de communit&eacute; SNMP saisie!
+err_no_apiuser				Pas de nom d&#146utilisateur Mikrotik API saisi!
+err_no_apipassword			Pas de mot de passe Mikrotik API saisi!
+err_no_free_ip_cm			Pas d&#146adresse CM IP libre disponible!
+err_no_free_ip_cpe			Pas d&#146adresse CPE IP libre disponible!
+err_invalid_paymentopt			Option de paiement invalide!
+err_enter_cardnum_prepaid		Seulement les utilisateurs pr&eacute;pay&eacute;s peuvent saisir des codes de carte!
+err_descr_empty				la description du service ne peut pas &ecirc;tre vide!
+err_price_negative			Les prix ne peuvent pas &ecirc;tre des nombres n&eacute;gatifs!
+err_srv_change_no_srv			Rien &agrave; annuler!
+err_srv_change_postpaid_active		Un service postpaid a &eacute;t&eacute; d&eacute;ja assign&eacute; aujourd&#146hui!
+err_changesrv_only_prepaid		Seulement les utilisateurs pr&eacute;pay&eacute;s peuvent changer de services!
+err_changesrv_prepaid_only		Seulement les utilisateurs pr&eacute;pay&eacute;s peuvent s&eacute;lectionner des services!
+err_op_not_allowed			L&#146op&eacute;ration n&#146est pas autoris&eacute;e!
+err_chgpswucp_disabled			Le changement du mot de passe n&#146est pas autoris&eacute;!
+err_buy_services_month_active		Le service mensuel est d&eacute;j&agrave; actif!
+err_buy_services_no_credit		Vous n&#146avez pas assez du cr&eacute;dit disponible. Le montant maximal est 
+err_buy_services_min_amount		Le montant minimal est 
+err_buy_services_amount			Montant erron&eacute;!
+err_buy_services_prepaid		Seulement les utilisateurs pr&eacute;pay&eacute;s peuvent acheter des services!
+err_add_credits_balance			Vous n&#146avez pas assez de balance disponible!
+err_login				Nom d&#146utilisateur ou mot de passe erron&eacute;!
+err_no_currency				Devise non d&eacute;fini!
+err_traffic_add_unitprice		Prix unitaire erron&eacute;!
+err_traffic_add_amount			Montant erron&eacute;!
+err_traffic_add_monthly			Seulement un mois peut &ecirc;tre ajout&eacute; &agrave; la fois!
+err_traffic_add_additional		Impossible d&#146ajouter des cr&eacute;dits suppl&eacute;mentaire s pour des comptes expir&eacute;s!
+err_money_add_amount			Montant erron&eacute;!
+err_invoice_exists			La facture existe dej&agrave;!
+err_payout_already_submitted		Le versement est autoris&eacute; d&eacute;j&agrave;!
+err_form_already_submitted		Le forme est autoris&eacute; d&eacute;j&agrave;!
+err_srvchange_already_submitted		Le service de change est d&eacute;j&agrave; autioris&eacute;!
+err_invoice_already_submitted		La facture est d&eacute;j&agrave; soumise!
+err_simuse_invalid			l&#146utilisation simultan"e est invalide!
+err_card_already_gen			Les cartes sont d&eacute;j&agrave; g&eacute;n&eacute;r&eacute;es!
+err_card_downlimit			la limite de t&eacute;l&eacute;chargement doit &ecirc;tre &eacute;gal ou sup&eacute;rieur &agrave; 0!
+err_card_uplimit			la limite de t&eacute;l&eacute;versement doit &ecirc;tre &eacute;gal ou sup&eacute;rieur &agrave; 0!
+err_card_uptimelimit			la limite de la dur&eacute;e en ligne doit &ecirc;tre &eacute;gal ou sup&eacute;rieur &agrave; 0!!
+err_card_expired			La carte pr&eacute;pay&eacute;e est expir&eacute;e!
+err_card_revoked			Carte pr&eacute;pay&eacute;e a &eacute;t&eacute; r&eacute;voqu&eacute;e!
+err_card_not_found			Carte pr&eacute;pay&eacute;e n&#146existe pas!
+err_card_no_srv				Le service n&#146est pas assign&eacute;!
+err_account_locked			Votre compte a &eacute;t&eacute; verouill&eacute;!
+err_credits_invalid			Les cr&eacute;dits ne peuvent pas &ecirc;tre n&eacute;gatifs!
+err_generating_ias			Une erreur est survenue lors de la g&eacute;n&eacute;ration du compte IAS !
+err_adding_credits			Une erreur est survenue en ajoutant des cr&eacute;dits!
+err_card_invalid			Num&eacute;ro de carte invalide!
+err_cannot_create_file			Impossible de cr&eacute;er un fichier!
+err_cannot_write_file			Impossible d&#146&eacute;diter un fichier!
+err_cannot_delete_file			Impossible de supprimer un fichier!
+err_card_expiration			La date d&#146expiration de la carte est invalide!
+err_card_value				Valeur de carte invalide!
+err_card_quantity			Quantit&eacute; indisponible!
+err_card_secret				Longueur secret invalide!
+err_unit_price				Le prix unitaire est toujours sup&eacute;rieur &agrave; z&eacute;ro!
+err_unit_time				L&#146unit&eacute; de la dur&eacute;e est toujours sup&eacute;rieur &agrave; z&eacute;ro!
+err_unit_trafficdl			L&#146unit&eacute; du trafic du t&eacute;l&eacute;chargement est toujours sup&eacute;rieur &agrave; z&eacute;ro!
+err_unit_trafficul			L&#146unit&eacute; du trafic du t&eacute;l&eacute;versement est toujours sup&eacute;rieur &agrave; z&eacute;ro!
+err_unit_trafficcomb			L&#146unit&eacute; du trafic combin&eacute; est toujours sup&eacute;rieur &agrave; z&eacute;ro!
+err_addamount				Le montant additionnel est toujours sup&eacute;rieur &egrave; z&eacute;ro!
+err_minamount				Le montant minimal ne peut pas &ecirc;tre z&eacute;ro ou un nombre n&eacute;gatif!
+err_rest_manager			Seulement les factures de l&#146administrateur actuel peuvent &ecirc;tre list&eacute;es!
+err_max_usernum				Le nombre maximal des utilisateurs est atteint!
+err_max_cmtsnum				Le nombre maximal des CMTSs est  atteint!
+err_max_nasnum				Le nombre maximal des NASs est atteint!
+err_zero_payout				Pri&egrave;re de saisir un chiffre different de z&eacute;ro!
+err_no_perm				Vous n&#146avez pas assez de privil&eacute;ges pour acceder &agrave; cette fonction
+err_mod_unavailable			Le module est indisponible!
+err_no_cts				Le syst&egrave;me de tracking des connexions n&#146est pas disponible dans cette version!
+err_no_simuse_attr			Pas d&#146utilisation simultan&eacute;e attribu&eacute;e pour cet utilisateur!
+err_user_exists				l&#146utilisateur existe d&eacute;j&agrave;!
+err_user_no_username			Nom d&#146utilisateur non autoris&eacute;!
+err_user_mac_problem			Format de l&#146adresse MAC est erron&eacute;!
+err_user_not_found			Utilisateur introuvable!
+err_manager_not_found			Administrateur introuvable!
+err_inv_not_found			Facture introuvable!
+err_user_name_length			Longueur du nom d&#146utilisateur est invalide!
+err_mac_cm				Adresse CM MAC invalide!
+err_mac_cpe				Adresse CPE MAC invalide!
+err_maccm_already_assigned		Adresse CM MAC d&eacute;j&egrave; assign&eacute;e &egrave; l&#146utilisateur
+err_maccpe_already_assigned		Adresse CPE MAC d&eacute;j&egrave; assign&eacute;e &egrave; l&#146utilisateur
+err_exp_date				La date d&#146expiration est invalide!
+err_payment_date			La date de paiement est invalide!
+err_username_not_valid			Caract&egrave;re invalide dans le nom d&#146utilisateur!
+err_managername_not_valid		Caract&egrave;re invalide dans le nom d&#146administrateur!
+err_no_nasname				Le nom du NAS n&#146est pas d&eacute;fini!
+err_no_apname				Le nom AP n&#146est pas d&eacute;fini!
+err_invalid_ip				Adresse IP n&#146est pas valable!
+err_no_nassecret			le NAS secret n&#146est pas d&eacute;fini!
+err_no_naspassword			Le mot de pase NAS n&#146est pas d&eacute;fini!
+err_nas_not_found			NAS introuvable!
+err_ap_not_found			AP introuvable!
+err_nas_exists				L&#146adresse NAS existe d&eacute;j&agrave;!
+err_ap_exists				L&#146adresse IP est d&eacute;j&egrave; assign&eacute; &egrave; un autre AP!
+err_pool_not_found			IP pool introuvable!
+err_cmts_not_found			CMTS introuvable!
+err_psw_nomatch				Le mot de passe ne convient pas!
+err_psw_null				Mot de passe accept&eacute;!
+err_psw_length				Longueur de mot de passe invalide!
+err_psw_oldpsw				Ce mot de passe ne convient pas!
+err_psw_invalid				Caract&egrave;re invalide dans le mot de passe!
+err_cant_del_admin			impossible de supprimer le super utilisateur!
+err_only_superuser			Les privil&eacute;ges du super utilisateur sont n&eacute;cessaires!
+err_cant_add_zero_mb			Impossible d&#146ajouter un trafic de z&eacute;ro!
+err_cant_add_zero_money			Impossible d&#146ajouter un montant de z&eacute;ro!
+err_srv_no_srvname			Le nom du service n&#146est pas autoris&eacute;!
+err_srv_not_found			Service introuvable!
+err_srv_exists				Le service existe d&eacute;j&agrave;!
+err_srv_not_sel				Pas de service s&eacute;lectionn&eacute;!
+err_ip_format				Le format de l&#146adresse IP est erron&eacute;!
+err_cm_ip_already_assigned		L&#146adresse CM IP est d&eacute;j&egrave; attribu&eacute;e &egrave; l&#146utilisateur
+err_cpe_ip_already_assigned		L&#146adresse CPE IP est d&eacute;j&egrave; attribu&eacute;e &egrave; l&#146utilisateur
+err_burst_dl				Le taux de t&eacute;l&eacute;chargement Burst ne peut pas &ecirc;tre inf&eacute;rieur au taux de t&eacute;l&eacute;chargement nominal!
+err_burst_ul				Le taux de t&eacute;l&eacute;versement Burst ne peut pas &ecirc;tre inf&eacute;rieur au taux de t&eacute;l&eacute;versement nominal!
+err_priority				les valeurs prioritaires &agrave; accepter sont du 1 &agrave; 8!
+err_ulbursttime				La dur&eacute;e du t&eacute;l&eacute;versement burst doit &ecirc;tre sup&eacute;rieur &agrave; z&eacute;ro!
+err_dlbursttime				La dur&eacute;e du t&eacute;l&eacute;chargemnt burst doit &ecirc;tre sup&eacute;rieur &agrave; z&eacute;ro!
+err_cant_find_nas			Impossible de trouver le NAS demand&eacute; &agrave; la base des donn&eacute;es!
+err_ias_no_srvname			Pas de nom du service d&#146acc&egrave;s instantan&eacute; est saisi!
+err_ias_price				Le prix doit &ecirc;tre sup&eacute;rieur &agrave; z&eacute;ro!
+err_ias_no_srv				Pas de service selectionn&eacute;!
+err_ias_downlimit			La limite de t&eacute;l&eacute;chargement doit &ecirc;tre z&eacute;ro ou un num&eacute;ro sup&eacute;rieur!
+err_ias_uplimit				La limite de t&eacute;l&eacute;versement doit &ecirc;tre z&eacute;ro ou un num&eacute;ro sup&eacute;rieur!
+err_ias_totallimit			La limite totale doit &ecirc;tre z&eacute;ro ou un num&eacute;ro sup&eacute;rieur!
+err_ias_uptimelimit			La limmite Uptime doit &ecirc;tre z&eacute;ro ou un num&eacute;ro sup&eacute;rieur!
+err_ias_expiretime			La dur&eacute;e disponible doit &ecirc;tre z&eacute;ro ou un num&eacute;ro sup&eacute;rieur!
+err_ias_exists				Le service d&#146acc&egrave;s instantan&eacute;e existe d&eacute;j&agrave;!
+err_ias_not_found			Le service d&#146acc&egrave;s instantan&eacute; introuvable!
+err_iaspayment_cancelled		Le service d&#146achat est annul&eacute;
+err_ias_validity			le format de la date de validit&eacute; est erron&eacute;!
+err_already_submitted			Le forme est d&eacute;j&agrave; autoris&eacute;!
+err_del_def_srv				Impossible de supprimer le service par d&eacute;faut!
+err_del_def_usergroup			Impossible de supprimer le groupe d&#146utilisateurs par d&eacute;faut!
+err_del_card_user			Impossible de supprimer des utilisateurs de carte!
+err_cc_unsupported_country		Le Pays est non support&eacute;!
+err_no_services_available		Pas de services disponible
+err_cc_unsupported_currency		Syst&egrave;me de devise n&#146est pas support&eacute;!
+err_db					Erreur base des donn&eacute;es!
+err_acc_already_verified		Le compte est d&eacute;j&agrave; v&eacute;rifi&eacute;!
+err_acc_not_selfreg			Ce compte n&#146est pas un utilisateur enregistr&eacute; automatiquement!
+err_invalid_verification		Code de v&eacute;rification invalide!
+err_not_own_user			Seulement les utilisateurs sont accessibles!
+err_radius_running			Le serveur RADIUS fonctionne d&eacute;j&agrave;!
+err_radius_notrunning			Le serveur RADIUS ne fonctionne pas!
+err_dhcp_running			Le serveur DHCP fonctionne d&eacute;j&egrave;!
+err_dhcp_notrunning			Le serveur DHCP ne fonctionne pas!
+err_dhcp_file				Erreur &egrave; l&#146acc&egrave;s du fichier de configuration DHCP!
+err_sms_maxnum				Le nombre maximal des codes des SMS envoy&eacute;s est atteint!
+err_ivalid_value			Valeur invalide!
+err_wrong_acc_type			Erreur type de compte!
+err_noreg_user				Cet utilisateur est enregistr&eacute; apr&egrave;s la p&eacute;riode du d&eacute;but de facturation!
+err_invalid_cartid			Carte Id invalide!
+err_invalid_warnlevel			Niveau d&#146avertissement invalide!
+err_tftp				Erreur &egrave; la g&eacute;n&eacute;ration du fichier de d&eacute;marrage tftp!
+
+// system messages
+
+msg_sync_ok				Rebuild succeeded
+msg_srv_change_same			Le m&ecirc;me service est d&eacute;j&agrave; actif
+msg_srv_change_already_scheduled	Le service de changement est d&eacute;j&agrave; pr&eacute;vu &agrave;  
+msg_srv_change_scheduled		Le service change est pr&eacute;vu
+msg_srv_change_cancelled		Le service de changement est annul&eacute;
+msg_srv_change_completed		Le service est chang&eacute; avec succ&egrave;s
+msg_series_revoked			Les s&eacute;ries des cartes pr&eacute;pay&eacute;s r&eacute;voqu&eacute;es
+msg_series_reactivated			Les s&eacute;ries des cartes pr&eacute;pay&eacute;s r&eacute;activ&eacute;es
+msg_series_deleted			Les s&eacute;ries des cartes pr&eacute;pay&eacute;s supprim&eacute;es
+msg_card_revoked			Des cartes pr&eacute;pay&eacute;s r&eacute;voqu&eacute;es
+msg_card_enabled			Carte(s) pr&eacute;pay&eacute;e(s) activ&eacute;e(s)
+msg_card_deleted			Carte(s) pr&eacute;pay&eacute;e(s) supprim&eacute;e(s)
+msg_card_entered			Cr&eacute;dits ajout&eacute;s avec succ&egrave;s
+msg_credits_added			Cr&eacute;dits ajout&eacute;s avec succ&egrave;s
+msg_cards_generated			Num&eacute;ros de carte g&eacute;n&eacute;r&eacute;s et stock&eacute;s avec succ&egrave;s
+msg_psw_updated				Mot de passe mis &agrave; jour avec succ&egrave;s
+msg_usergroup_created			Groupe d&#146utilisateurs enregistr&eacute;
+msg_usergroup_updated			Groupe d&#146utilisateur mis &agrave; jour avec succ&egrave;s
+msg_usergroup_deleted			Groupe(s)d&#146utilisateur supprim&eacute;(s)
+msg_invoice_updated			Facture mise &agrave; jour
+msg_settings_updated			La configuration du syst&egrave;me est mise &agrave; jour
+msg_psw_changed				Mot de passe chang&eacute;
+msg_user_logged_out			Vous &ecirc;tes d&eacute;connect&eacute;
+msg_user_deleted			Utilisateur(s) supprim&eacute;
+msg_user_enabled			Utilisateur(s) activ&eacute;
+msg_user_disabled			Utilisateur(s) d&eacute;sactiv&eacute;
+msg_user_created			Utilisateur cr&eacute;e avec succ&egrave;s
+msg_user_updated			Utilisateur mis &agrave; jour avec succ&egrave;s
+msg_manager_enabled			Administrateur(s) activ&eacute;
+msg_manager_disabled			Administrateur(s) d&eacute;sactiv&eacute;
+msg_manager_created			Administrateur cr&eacute;e avec succ&egrave;s
+msg_manager_updated			Administrateur mis &agrave; jour avec succ&egrave;s
+msg_manager_deleted			Administrateur(s) supprim&eacute;
+msg_service_enabled			Service(s) activ&eacute;
+msg_service_disabled			Service(s) d&eacute;sactiv&eacute;
+msg_service_created			Service cr&eacute;e avec succ&egrave;s
+msg_service_updated			Service mis &agrave; jour avec succ&egrave;s
+msg_service_deleted			Service(s) supprim&eacute;
+msg_credits_added			Cr&eacute;dits ajout&eacute;s
+msg_nas_created				Nouveau NAS cr&eacute;e
+msg_nas_updated				NAS est mis &egrave; jour
+msg_nas_deleted				NAS supprim&eacute;
+msg_ap_created				New AP est enregistr&eacute;
+msg_ap_updated				AP est mis &egrave; jour
+msg_ap_deleted				AP est supprim&eacute;
+msg_pool_created			Nouveau IP pool enregistr&eacute;
+msg_pool_updated			IP pool mis &egrave; jour
+msg_pool_deleted			IP pool supprim&eacute;
+msg_cmts_created			Nouveau CMTS inscrit
+msg_cmts_updated			CMTS mis &egrave; jour
+msg_cmts_deleted			CMTS supprim&eacute;
+msg_ias_created				Le Service d&#146acc&egrave;s instantan&eacute; cr&eacute;e avec succ&egrave;s
+msg_ias_updated				Le Service d&#146acc&egrave;s instantan&eacute; est mis &agrave; jour
+msg_ias_deleted				Le Service d&#146acc&egrave;s instantan&eacute; est supprim&eacute; 
+msg_ias_enabled				Le Service d&#146acc&egrave;s instantan&eacute; (s) est activ&eacute;
+msg_ias_disabled			Le(s) service(s) d&#146acc&egrave;s instantan&eacute;e(s) est d&eacute;sactiv&eacute;
+msg_account_verified			Votre compte a &eacute;t&eacute; v&eacute;rifi&eacute; avec succ&egrave;s
+msg_trial_expires			Cette licence expire le
+msg_acc_credited			Le compte du revendeur est cr&eacute;dit&eacute;
+msg_code_sent				Envoy&eacute; au num&eacute;ro du portable
+msg_disconnected			Demande de d&eacute;connexion est envoy&eacute;e
+msg_verifysentemail			Le code de v&eacute;rification a &eacute;t&eacute; envoy&eacute; &egrave; votre adresse mail
+msg_verifysentsms			Le code de v&eacute;rification a &eacute;t&eacute; envoy&eacute; &egrave; votre portable
+msg_newpswsentemail			Le nouveau mot de passe a &eacute;t&eacute; envoy&eacute; &egrave; votre adresse mail
+msg_newpswactive			V&eacute;rifier votre portable pour votre nouveau mot de passe
+
+// array elements
+
+arr_srvtype0				prepay&eacute;
+arr_srvtype1				postpay&eacute;
+arr_taxtype0				inclu
+arr_taxtype1				exclu
+arr_paymode0				Paiement en esp&egrave;ces
+arr_paymode1				Transfert banque
+arr_paymode2				Interne
+arr_paymode3				Carte pr&eacute;pay&eacute;e
+arr_paymode4				PayPal Website Payments Standard
+arr_paymode5				PayPal Website Payments Pro
+arr_paymode6				PayPal Express Checkout
+arr_paymode7				Netcash
+arr_paymode8				Authorize.Net
+arr_paymode9				DPS Paiement Express
+arr_paymode10				2Checkout
+arr_acctype0				Utilisateur r&eacute;gulier
+arr_acctype1				seulement authentification MAC
+arr_timeunit0				minute(s)
+arr_timeunit1				heure(s)
+arr_timeunit2				jour(s)
+arr_timeunit3				mois
+arr_month0				janvier
+arr_month1				f&eacute;vrier
+arr_month2				mars
+arr_month3				avril
+arr_month4				mai
+arr_month5				juin
+arr_month6				juillet
+arr_month7				aout
+arr_month8				septembre
+arr_month9				octobre
+arr_month10				novembre
+arr_month11				decembre
+arr_cardexpiration0			heures
+arr_cardexpiration1			jours
+arr_cardexpiration2			mois
+arr_syslog0				Utilisateur cr&eacute;e
+arr_syslog1				Utilisateur modifi&eacute;
+arr_syslog2				Utilisateur supprim&eacute;
+arr_syslog3				L&#146administrateur est connect&eacute;
+arr_syslog4				L&#146administrateur est d&eacute;connect&eacute;
+arr_syslog5				Le r&eacute;glage du syst&egrave;me est chang&eacute;
+arr_syslog6				L&#146administrateur est cr&eacute;e
+arr_syslog7				L&#146administrateur est modifi&eacute;
+arr_syslog8				L&#146administrateur est supprim&eacute;
+arr_syslog9				Le service est cr&eacute;e
+arr_syslog10				Le service est modifi&eacute;
+arr_syslog11				Le service est supprim&eacute;
+arr_syslog12				Le NAS est cr&eacute;e
+arr_syslog13				Le NAS est modifi&eacute;
+arr_syslog14				Le NAS est supprim&eacute;
+arr_syslog15				Email lanc&eacute;
+arr_syslog16				La facture est modifi&eacute;
+arr_syslog17				P&eacute;riode sp&eacute;ciale est modifi&eacute;e
+arr_syslog18				Le Groupe d&#146utilisateur est modifi&eacute;
+arr_syslog19				La P&eacute;riode sp&eacute;ciale est cr&eacute;ee
+arr_syslog20				le Groupe d&#146utilisateur est cr&eacute;e
+arr_syslog21				Le lot des factures est lanc&eacute;
+arr_syslog22				Carte revoqu&eacute;
+arr_syslog23				Les s&eacute;ries de carte sont g&eacute;n&eacute;r&eacute;es
+arr_syslog24				Le mod&egrave;le IAS est cr&eacute;e
+arr_syslog25				Le mod&egrave;le IAS est modifi&eacute;
+arr_syslog26				Le mod&egrave;le IAS est supprim&eacute;
+arr_syslog27				IP pool inscrit
+arr_syslog28				IP pool mis &egrave; jour
+arr_syslog29				IP pool supprim&eacute;
+arr_syslog30				CMTS inscrit
+arr_syslog31				CMTS mis &egrave; jour
+arr_syslog32				CMTS supprim&eacute;
+arr_syslog33				AP inscrit
+arr_syslog34				AP mis &egrave; jour
+arr_syslog35				AP supprim&eacute;
+arr_nastype0				Mikrotik
+arr_nastype1				StarOS
+arr_nastype2				ChilliSpot
+arr_nastype3				Cisco
+arr_nastype4				pfSense
+arr_nastype5				Other
+arr_apaccessmode0			SNMP
+arr_apaccessmode1			Mikrotik API

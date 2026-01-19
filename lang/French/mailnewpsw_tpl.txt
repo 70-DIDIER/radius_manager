@@ -1,0 +1,6 @@
+Cher {USER}!
+
+Votre nouveau mot de passe est: {PASSWORD}
+
+Cordialement,
+L'administrateur

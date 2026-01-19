@@ -1,0 +1,13 @@
+Cher {USERNAME}!
+
+Votre compte expirera bient&ocirc;t.
+
+Trafic de t&eacute;l&eacute;chargement: {AVAILDL}
+Trafic de t&eacute;l&eacute;versement: {AVAILUL}
+Trafic total: {AVAILTOTAL}
+Dur&eacute;e en ligne: {AVAILUPTIME}
+
+Pri&egrave;re de recharger votre compte le plut&ocirc;t possible.
+
+Cordialement,
+L'administrateur

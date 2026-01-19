@@ -1,0 +1,14 @@
+Nouveau utilisateur a &eacute;t&eacute; inscrit
+
+Nom d'utilisateur: {USERNAME}
+Nom: {FIRSTNAME}
+Pr&eacute;nom: {LASTNAME}
+Adresse: {ADDRESS}
+Ville: {CITY}
+ZIP: {ZIP}
+Pays: {COUNTRY}
+Gouvernorat: {STATE}
+T&eacute;l&eacute;phone: {PHONE}
+Portable: {MOBILE}
+Adresse mail: {EMAIL}
+Service: {SRVNAME}

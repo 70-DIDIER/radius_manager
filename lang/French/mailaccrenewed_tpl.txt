@@ -1,0 +1,12 @@
+Cher {USERNAME}!
+
+Votre compte a &eacute;t&eacute; renouvel&eacute;.
+
+Trafic de t&eacute;l&eacute;chargement disponible: {NEWDL} MB
+Trafic de t&eacute;l&eacute;versement disponible: {NEWUL} MB
+Trafic total disponible: {NEWTOTAL} MB
+Dur&eacute;e en ligne disponible: {NEWONLINETIME}
+Expiration: {NEWEXPIRATION}
+
+Cordialement,
+L'administrateur

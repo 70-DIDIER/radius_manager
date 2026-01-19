@@ -1,0 +1,8 @@
+Cher {USER}!
+
+Veuillez utiliser le lien suivant pour activer votre nouveau mot de passe:
+
+{LINK}
+
+Cordialement,
+L'administrateur

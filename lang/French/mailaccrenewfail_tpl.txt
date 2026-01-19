@@ -1,0 +1,9 @@
+Cher {USERNAME}!
+
+Vous n'avez pas assez de solde disponible, votre compte ne peut pas &ecirc;tre renouvel&eacute; en ce moment.
+
+Solde disponible : {AVAILDEPOSIT} {CURRENCY}
+Solde exig&eacute;: {SRVPRICE} {CURRENCY}
+
+Cordialement,
+L'administrateur

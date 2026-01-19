@@ -1,0 +1,10 @@
+Un nouveau utilisateur IAS a &eacute;t&eacute; inscrit
+
+IAS ID: {IASID}
+Nom: {FIRSTNAME}
+Prénom: {LASTNAME}
+Adresse: {ADDRESS}
+Ville: {CITY}
+ZIP: {ZIP}
+Pays: {COUNTRY}
+Gouvernorat: {STATE}

@@ -1,0 +1,2381 @@
+//
+// Radius Manager string definitions file
+//
+// There must be a TAB character between token and strings
+//
+
+// ACP Identifiant
+
+{ACPLOGIN0}	Panneau de contr&ocirc;le des utilisateurs
+{ACPLOGIN1}	Nom de l&#146administarteur
+{ACPLOGIN2}	Mot de passe
+{ACPLOGIN3}	Identifiant
+{ACPLOGIN4}	Identifiant s&eacute;curis&eacute;
+{ACPLOGIN5}	Radius Manager - Administration Control Panel
+
+// ACP d&eacute;connexion
+
+{ACPLOGOUT0}	Panneau de contr&ocirc;le des utilisateurs
+{ACPLOGOUT1}	Rediriger vers la page de l&#146Identifiant ...
+{ACPLOGOUT2}	Identifiant
+{ACPLOGOUT3}	Radius Manager - Panneau de contr&ocirc;le et d&#146administration
+
+// ACP rediriger
+
+{RDRCT0}	Rediriger vers la page demand&eacute;e...
+{RDRCT1}	Cliquer ici pour forcer la redirection
+{RDRCT2}	Rediriger...
+
+// ACP principal
+
+{ACPMAIN0}	Nom du superviseur
+{ACPMAIN1}	Date
+{ACPMAIN2}	Version
+{ACPMAIN3}	Superviseur Radius - Panneau de contr&ocirc;le et d&#146administration
+{ACPMAIN4}	serveur RADIUS
+{ACPMAIN5}	serveur DHCP  
+
+// ACP accueil
+
+{HOME0}		Accueil
+{HOME1}		Tous droits r&eacute;serv&eacute;s.
+{HOME2}		Duplication non authoris&eacute; ou Utilisation<br>de ce software est interdite.
+{HOME3}		FIN DE CONTRAT DE LICENCE UTILISATEUR
+{HOME4}		Version
+
+// ACP Trouver cartes de recharge
+
+{FNDRFL0}	Trouver les cartes de recharge
+{FNDRFL1}	PIN
+{FNDRFL2}	S&eacute;ries
+{FNDRFL3}	Activ&eacute; par
+{FNDRFL4}	Activ&eacute; le
+{FNDRFL5}	Etat
+{FNDRFL6}	N&#146importe
+{FNDRFL7}	Activ&eacute;
+{FNDRFL8}	Expir&eacute;
+{FNDRFL9}	Revoqu&eacute;
+{FNDRFL10}	Rechercher
+{FNDRFL11}	Forme R&eacute;initialiser  
+
+// ACP v&eacute;rification carte de recharge
+
+{CHKCARD0}	V&eacute;rifier la carte de recharge
+{CHKCARD1}	Num&eacute;ro de la carte
+{CHKCARD2}	Des champs sont obligatoires!
+{CHKCARD3}	V&eacute;rifier la carte
+
+// ACP affichage Remplir les donn&eacute;es de la carte
+
+{SHOWCARD0}	Remplir les donn&eacute;es de la carte
+{SHOWCARD1}	Num&eacute;ro de la carte
+{SHOWCARD2}	S&eacute;ries
+{SHOWCARD3}	Cr&eacute;e le
+{SHOWCARD4}	Expiration
+{SHOWCARD5}	Valeur de la carte
+{SHOWCARD6}	Activ&eacute; par
+{SHOWCARD7}	Activ&eacute; le
+
+// ACP eula
+
+{EULA0}		Fin de licence utilisateur 
+
+// ACP Configurations du syst&egrave;me
+
+{SYSET0}	Configurations du syst&egrave;me
+{SYSET1}	Devise
+{SYSET2}	Pourcentage VAT 
+{SYSET3}	Synchroniser les comptes des messages &eacute;lectroniques UNIX 
+{SYSET4}	Supervision des quotas du disque pour les utilisateurs UNIX
+{SYSET5}	Disk quota UNIX mod&egrave;le utilisateur
+{SYSET6}	Permettre le changement des services (UCP)
+{SYSET7}	Remettre &agrave; z&eacute;ro les compteurs &agrave; partir du service changer
+{SYSET8}	Type de taxe pour paiement en esp&egrave;ces
+{SYSET9}	Type de taxe pour transfert banque
+{SYSET10}	Option de paiement
+{SYSET11}	D&eacute;sactiver des utilisateurs pour factures non pay&eacute;es
+{SYSET12}	Les Champs sont obligatoires!
+{SYSET13}	Mettre &agrave; jour la configuration
+{SYSET14}	Inclu
+{SYSET15}	Exclu
+{SYSET16}	Jours
+{SYSET17}	Langage du syst&egrave;me par d&eacute;faut
+{SYSET18}	M&eacute;thode de la d&eacute;connexion
+{SYSET19}	NAS
+{SYSET20}	Distant
+{SYSET21}	Avertissement du t&eacute;l&eacute;chargement
+{SYSET22}	MB
+{SYSET23}	Avertissement du t&eacute;l&eacute;chargement montant
+{SYSET24}	Avertissement trafic total
+{SYSET25}	Avertissement dur&eacute;e en ligne
+{SYSET26}	Avertissement d&#146expiration
+{SYSET27}	(HH:MM:SS)
+{SYSET28}	jours
+{SYSET29}	Envoyer un mail pour avertissement
+{SYSET30}	Activer l&#146inscription automatiquement
+{SYSET31}	Permettre l&#146&eacute;dition des informations de l&#146utilisateur(UCP)
+{SYSET32}	Paiements sur site PayPal 
+{SYSET33}	Masquer les limites en affichant la liste des utilisateurs(performance)
+{SYSET34}	envoyer les notifications du mail
+{SYSET35}	Passerelles de paiement disponibles
+{SYSET36}	Interne
+{SYSET37}	Paiements sur site PayPal Pro
+{SYSET38}	V&eacute;rification PayPal Express 
+{SYSET39}	Esp&egrave;ce
+{SYSET40}	Synchroniser le compte UNIX le
+{SYSET41}	Localhost
+{SYSET42}	Hote distant utilisant RSH
+{SYSET43}	Hote UNIX distant
+{SYSET44}	Champs d&#146inscription est obligatoire
+{SYSET45}	Pr&eacute;nom
+{SYSET46}	Nom
+{SYSET47}	Adresse
+{SYSET48}	Ville
+{SYSET49}	ZIP
+{SYSET50}	Pays
+{SYSET51}	Gouvernorat ou province
+{SYSET52}	T&eacute;l&eacute;phone
+{SYSET53}	Portable
+{SYSET54}	Email
+{SYSET55}	V&eacute;rifier l&#146auto-inscription & les comptes IAS 
+{SYSET56}	V&eacute;rouiller les adresses MAC des utilisateurs des cartes
+{SYSET57}	Date du d&eacute;but de la p&eacute;riode de facturation
+{SYSET58}	1-365
+{SYSET59}	Permettre de changer les mots de passe (UCP)
+{SYSET60}	Date pour renouveller les comptes postpaid 
+{SYSET61}	Authorize.Net
+{SYSET62}	Param&egrave;tres g&eacute;n&eacute;raux
+{SYSET63}	Notifications  
+{SYSET64}	Facturation et paiements
+{SYSET65}	Param&egrave;tres du compte
+{SYSET66}	Synchronisation du compte
+{SYSET67}	Paiement DPS Express
+{SYSET68}	Enable redeeming voucher (UCP)
+{SYSET69}	Enable purchasing credits (UCP)
+{SYSET70}	2Checkout
+{SYSET71}	Jamais
+{SYSET72}	Seulement &agrave; l&#146expiration
+{SYSET73}	Tout moment
+{SYSET74}	Niveau d&#146alarme
+{SYSET75}	Valeur fixe
+{SYSET76}	Pourcentage
+{SYSET77}	Avertir le gestionnaire lors de l&#146inscription (email)
+{SYSET78}	Nouveau service activ&eacute; (email)
+{SYSET79}	Renouvellement du compte (email)
+{SYSET80}	Message de bienvenue (SMS)
+{SYSET81}	Champs IAS obligatoires
+{SYSET82}	Adresse &eacute;lectronique
+{SYSET83}	portable
+{SYSET84}	VAT ID
+
+// ACP Liste des utilisateurs
+
+{LSTUSR0}	Liste des utilisateurs
+{LSTUSR1}	Nom d&#146utilisateur
+{LSTUSR2}	Nom du service
+{LSTUSR3}	IP statique
+{LSTUSR4}	Limite de t&eacute;l&eacute;chargement
+{LSTUSR5}	Limite de t&eacute;lachargement montant
+{LSTUSR6}	Expiration
+{LSTUSR7}	Limite de la dur&eacute;e en ligne
+{LSTUSR8}	Derni&egrave;re d&eacute;connexion
+{LSTUSR9}	Commentaire
+{LSTUSR10}	Action
+{LSTUSR11}	Active
+{LSTUSR12}	Expir&eacute;
+{LSTUSR13}	d&eacute;sactiv&eacute;
+{LSTUSR14}	En ligne
+{LSTUSR15}	Activer des utilisateurs
+{LSTUSR16}	D&eacute;sactiver des utilisateurs
+{LSTUSR17}	supprimer des utilisateurs
+{LSTUSR18}	Limite totale
+{LSTUSR19}	Export to CSV
+{LSTUSR20}	Enregistr&eacute;
+{LSTUSR21}	non v&eacute;rifi&eacute;
+{LSTUSR22}	Pr&eacute;nom
+{LSTUSR23}	Nom
+{LSTUSR24}	Soci&eacute;t&eacute;
+{LSTUSR25}	Adresse
+{LSTUSR26}	Ville
+{LSTUSR27}	ZIP
+{LSTUSR28}	Pays
+{LSTUSR29}	Etat
+{LSTUSR30}	T&eacute;l&eacute;phone
+{LSTUSR31}	Portable
+{LSTUSR32}	Mail
+{LSTUSR33}	CM MAC
+{LSTUSR34}	CM IP
+{LSTUSR35}	D&eacute;connecter
+
+// ACP Liste des groupes d&#146utilisateurs
+
+{LSTUSRGRP0}	Liste des groupes d&#146utilisateurs
+{LSTUSRGRP1}	Nom du groupe d&#146utilisateurs
+{LSTUSRGRP2}	Action
+{LSTUSRGRP3}	suppression selectionn&eacute; 
+{LSTUSRGRP4}	Description
+
+// ACP Editer groupe d&#146utilisateurs
+
+{EDUSRGRP0}	Editer groupe d&#146utilisateurs
+{EDUSRGRP1}	Nom du groupe
+{EDUSRGRP2}	Description
+{EDUSRGRP3}	Des champs sont obligatoires!
+{EDUSRGRP4}	Mise &agrave; jour
+{EDUSRGRP5}	Supprimer
+
+// ACP Nouveau groupe d&#146utilisateur
+
+{NEWUSRGRP0}	Nouveau groupe d&#146utilisateur
+{NEWUSRGRP1}	Nom du groupe
+{NEWUSRGRP2}	Description
+{NEWUSRGRP3}	Des champs sont obligatoires!
+{NEWUSRGRP4}	Cr&eacute;er un groupe
+
+// ACP confirmer supprimer un groupe utilisateur
+
+{CFMDELUSRGRP0}	Message syst&egrave;me 
+{CFMDELUSRGRP1}	Supprimer un groupe utilisateur
+{CFMDELUSRGRP2}	Supprimer
+
+// ACP confirm disconnect user
+
+{CFMLOGOUT0}	D&eacute;connecter utilisateur
+{CFMLOGOUT1}	&ecirc;tes-vous s&ucirc;r de d&eacute;connecter toutes les sessions de l&#146utilisateur selectionn&eacute;?
+{CFMLOGOUT2}	D&eacute;connecter
+
+// ACP Trouver des utilisateurs
+
+{FNDUSR0}	Trouver des utilisateurs
+{FNDUSR1}	Filtrer des param&egrave;tres
+{FNDUSR2}	Nom d&#146utilisateur ou MAC
+{FNDUSR3}	Statut de l&#146utilisateur
+{FNDUSR4}	Type d&#146utilisateur
+{FNDUSR5}	Adresse MAC 
+{FNDUSR6}	Adresse IP statique
+{FNDUSR7}	Nom de la soci&eacute;t&eacute;
+{FNDUSR8}	Num&eacute;ro du t&eacute;l&eacute;phone
+{FNDUSR9}	Num&eacute;ro du portable
+{FNDUSR10}	Adresse
+{FNDUSR11}	Ville
+{FNDUSR12}	ZIP
+{FNDUSR13}	Nom du service
+{FNDUSR14}	Commentaire
+{FNDUSR15}	Editer utilisateur
+{FNDUSR16}	Nom d&#146utilisateur, MAC, PIN
+{FNDUSR17}	Tout
+{FNDUSR18}	Activ&eacute;
+{FNDUSR19}	D&eacute;sactiv&eacute;
+{FNDUSR20}	Pr&eacute;pay&eacute;
+{FNDUSR21}	Postpaid
+{FNDUSR22}	Email seulement
+{FNDUSR23}	Chercher utilisateurs
+{FNDUSR24}	Editer utilisateur 
+{FNDUSR25}	Adresse MAC du CM
+{FNDUSR26}	Entr&eacute;e de la liste d&#146acc&egrave;s
+{FNDUSR27}	Pr&eacute;nom
+{FNDUSR28}	Nom
+{FNDUSR29}	Email
+{FNDUSR30}	Pays
+{FNDUSR31}	Gouvernorat
+{FNDUSR32}	Groupe
+{FNDUSR33}	Propri&eacute;taire
+{FNDUSR34}	Contrat ID
+{FNDUSR35}	Type de compte
+{FNDUSR36}	N&#146importe
+{FNDUSR37}	R&eacute;gulier
+{FNDUSR38}	Hotspot MAC
+{FNDUSR39}	DOCSIS
+{FNDUSR40}	Liste d&#146acc&agrave;s Mikrotik
+{FNDUSR41}	Liste d&#146acc&agrave;s StarOS
+{FNDUSR42}	Actif
+{FNDUSR43}	Expir&eacute;
+{FNDUSR44}	Carte pr&eacute;pay&eacute; classqiue
+{FNDUSR45}	Service d&#146acc&agrave;s instantan&eacute;e
+{FNDUSR46}	Informations d&#146utilisation
+{FNDUSR47}	N&#146importe
+{FNDUSR48}	Utilis&eacute;
+{FNDUSR49}	Non utilis&eacute;
+
+// ACP Nouveau utilisateur
+
+{NEWUSR0}	Nouveau utilisateur
+{NEWUSR1}	Donn&eacute;es g&eacute;n&eacute;rales de l&#146utilisateur
+{NEWUSR2}	Nom de l&#146utilisateur ou adresse MAC
+{NEWUSR3}	Activ&eacute;
+{NEWUSR4}	Type d&#146utilisateur
+{NEWUSR5}	Mot de passe
+{NEWUSR6}	Confirmer le mot de passe
+{NEWUSR7}	Adresse MAC du CPE
+{NEWUSR8}	Adresse IP statique
+{NEWUSR9}	Utilisation simultan&eacute;e
+{NEWUSR10}	Nom de la soci&eacute;t&eacute;
+{NEWUSR11}	Adresse
+{NEWUSR12}	Ville
+{NEWUSR13}	ZIP
+{NEWUSR14}	Num&eacute;ro de t&eacute;l&eacute;phone
+{NEWUSR15}	Num&eacute;ro de portable
+{NEWUSR16}	Id VAT 
+{NEWUSR17}	Service
+{NEWUSR18}	Limite de t&eacute;l&eacute;chargement
+{NEWUSR19}	Limite de t&eacute;l&eacute;chargement montant
+{NEWUSR20}	Expiration du compte
+{NEWUSR21}	Dur&eacute;e en ligne disponible
+{NEWUSR22}	Commentaire
+{NEWUSR23}	Donn&eacute;es DOCSIS 
+{NEWUSR24}	Adresse MAC du CM
+{NEWUSR25}	Adresse &eacute;l&eacute;ctronique
+{NEWUSR26}	(4-32 caract&egrave;res)
+{NEWUSR27}	Utilisateur r&eacute;gulier 
+{NEWUSR28}	utilisateur MAC Hotspot 
+{NEWUSR29}	(4-32 caract&egrave;res)
+{NEWUSR30}	Permettre ce MAC seulement
+{NEWUSR31}	Utiliser l&#146adresse IP statique
+{NEWUSR32}	Octets
+{NEWUSR33}	AAAA-MM-JJ
+{NEWUSR34}	(HH:MM:SS)
+{NEWUSR35}	des champs sont obligatoires!
+{NEWUSR36}	Ajouter un utilisateur
+{NEWUSR37}	Entr&eacute;e de la liste d&#146acc&egrave;s Mikrotik  
+{NEWUSR38}	Entr&eacute;e de la liste d&#146acc&egrave;s StarOS 
+{NEWUSR39}	Limite totale
+{NEWUSR40}	Pr&eacute;nom
+{NEWUSR41}	Nom
+{NEWUSR42}	Pays
+{NEWUSR43}	Gouvernorat
+{NEWUSR44}	Cr&eacute;dit
+{NEWUSR45}	Groupe d&#146utilisateurs
+{NEWUSR46}	Attributs clients RADIUS
+{NEWUSR47}	Adresse IP mode CM
+{NEWUSR48}	Adresse IP mode CPE
+{NEWUSR49}	NAS pool ou DHCP
+{NEWUSR50}	IP pool
+{NEWUSR51}	Contrat ID
+{NEWUSR52}	G&eacute;olocalisation (lat., long.)
+{NEWUSR53}	deg. 
+
+// ACP Editer utilisateur
+
+{EDUSR0}	Editer utilisateur
+{EDUSR1}	Activ&eacute;
+{EDUSR2}	Mot de passe
+{EDUSR3}	Confirmer le mot de passe
+{EDUSR4}	Adresse MAC du CPE
+{EDUSR5}	Adresse IP statique 
+{EDUSR6}	Utilisation simultan&eacute;e
+{EDUSR7}	Nom de la soci&eacute;t&eacute;
+{EDUSR8}	Adresse
+{EDUSR9}	Ville
+{EDUSR10}	ZIP
+{EDUSR11}	Num&eacute;ro de t&eacute;l&eacute;phone
+{EDUSR12}	Num&eacute;ro du portable
+{EDUSR13}	Id VAT 
+{EDUSR14}	Service
+{EDUSR15}	Limite de t&eacute;l&eacute;chargement
+{EDUSR16}	Limite de t&eacute;l&eacute;chargement montant
+{EDUSR17}	Expiration du compte
+{EDUSR18}	Dur&eacute;e en ligne disponible
+{EDUSR19}	Cr&eacute;dit
+{EDUSR20}	le code PIN de la carte de recharge est faux
+{EDUSR21}	Commentaire
+{EDUSR22}	Nom de l&#146utilisateur
+{EDUSR23}	Type de compte
+{EDUSR24}	Etat de compte
+{EDUSR25}	S&eacute;ries de carte
+{EDUSR26}	Enregistr&eacute; le
+{EDUSR27}	Enregistr&eacute; par
+{EDUSR28}	Etat de connexion
+{EDUSR29}	IP actuel
+{EDUSR30}	Derni&egrave;re d&eacute;connexion
+{EDUSR31}	Service changer
+{EDUSR32}	nom du nouveau service
+{EDUSR33}	Donn&eacute;es DOCSIS
+{EDUSR34}	Adresse MAC du CM
+{EDUSR35}	Adresse &eacute;l&eacute;ctronique
+{EDUSR36}	(4-32 caract&egrave;res)
+{EDUSR37}	Autoriser cette adresse MAC seulement
+{EDUSR38}	Utiliser l&#146adresse IP statique
+{EDUSR39}	Octets
+{EDUSR40}	AAAA-MM-JJ
+{EDUSR41}	(HH:MM:SS)
+{EDUSR42}	des champs sont obligatoires!
+{EDUSR43}	Mise &agrave; jour de l&#146utilisateur
+{EDUSR44}	Limite totale
+{EDUSR45}	Pr&eacute;nom
+{EDUSR46}	Nom
+{EDUSR47}	Pays
+{EDUSR48}	Etat
+{EDUSR49}	Fois
+{EDUSR50}	Alerte envoy&eacute;
+{EDUSR51}	ID de l&#146appelant
+{EDUSR52}	NAS
+{EDUSR53}	V&eacute;rification du code
+{EDUSR54}	V&eacute;rifi&eacute;
+{EDUSR55}	le code de v&eacute;rification saisi est faux
+{EDUSR56}	Code de v&eacute;rification envoy&eacute;
+{EDUSR57}	Propri&eacute;taire du compte
+{EDUSR58}	SMS de v&eacute;rification envoy&eacute; &agrave;
+{EDUSR59}	Changer le mot de passe
+{EDUSR60}	Grouoe d&#146utilisateur
+{EDUSR61}	Attributs clients RADIUS
+{EDUSR62}	NAS pool ou DHCP
+{EDUSR63}	IP pool
+{EDUSR64}	IP statique
+{EDUSR65}	CM S/N ratio
+{EDUSR66}	Puissance TX CM  
+{EDUSR67}	Puissance RX CM 
+{EDUSR68}	Dur&eacute;e de fonctionnement CM 
+{EDUSR69}	Ping time CM
+{EDUSR70}	ID Contrat 
+{EDUSR71}	SMS d&#146activation du mot de passe envoy&eacute;
+{EDUSR72}	CPE MAC
+{EDUSR73}	CPE IP
+{EDUSR74}	Aperçu du compte
+{EDUSR75}	D&eacute;tails DOCSIS 
+{EDUSR76}	Canal Upstream 
+{EDUSR77}	D&eacute;tails WiFi 
+{EDUSR78}	Point d&#146acc&agrave;s
+{EDUSR79}	Niveau du signal
+{EDUSR80}	SNR
+{EDUSR81}	CCQ
+{EDUSR82}	G&eacute;olocalisation (lat., long.)
+{EDUSR83}	deg.
+{EDUSR84}	CMTS
+
+// ACP Ajouter des cr&eacute;dits
+
+{ADDCRED0}	Ajouter des cr&eacute;dits
+{ADDCRED1}	Nom de l&#146utilisateur
+{ADDCRED2}	Nom du service actif
+{ADDCRED3}	Unit&eacute; du trafic du t&eacute;l&eacute;chargement
+{ADDCRED4}	Unit&eacute; de la date d&#146expiration
+{ADDCRED5}	Mode ajouter cr&eacute;dit
+{ADDCRED6}	Mode de paiement
+{ADDCRED7}	Prix unitaire
+{ADDCRED8}	Montant
+{ADDCRED9}	Prix net
+{ADDCRED10}	Prix total
+{ADDCRED11}	VAT
+{ADDCRED12}	Champ de remarque sur les factures
+{ADDCRED13}	Commentaire interne
+{ADDCRED14}	MB
+{ADDCRED15}	Normal
+{ADDCRED16}	mode cr&eacute;dits suppl&eacute;mentaires 
+{ADDCRED17}	Esp&egrave;ce
+{ADDCRED18}	Transfert banque
+{ADDCRED19}	V&eacute;rouiller le prix unitaire
+{ADDCRED20}	Suivant
+{ADDCRED21}	Avertissement!
+{ADDCRED22}	Chaque action est enregistr&eacute;e!
+{ADDCRED23}	liste des factures
+{ADDCRED24}	Rapport du trafic
+{ADDCRED25}	les donn&eacute;es sont-elles correctes?
+{ADDCRED26}	Unit&eacute; du trafic t&eacute;l&eacute;versement 
+{ADDCRED27}	Unit&eacute; du trafic total
+{ADDCRED28}	Unit&eacute; de dur&eacute;e en ligne
+{ADDCRED29}	V&eacute;rouiller le montant
+
+// ACP Confirmer ajouter des cr&eacute;dits
+
+{CFMADDCRED0}	Confirmer ajouter des cr&eacute;dits
+{CFMADDCRED1}	Nom de l&#146utilisateur
+{CFMADDCRED2}	Nom du service actif
+{CFMADDCRED3}	mode de paiement selectionn&eacute;
+{CFMADDCRED4}	Download traffic unit
+{CFMADDCRED5}	Unit&eacute; de la date d&#146expiration 
+{CFMADDCRED6}	Prix unitaire
+{CFMADDCRED7}	Montant
+{CFMADDCRED8}	Prix unitaire
+{CFMADDCRED9}	Prix total
+{CFMADDCRED10}	VAT
+{CFMADDCRED11}	Donn&eacute;es additionnelles
+{CFMADDCRED12}	Nouvelle date d&#146expiration
+{CFMADDCRED13}	Trafic de t&eacute;l&eacute;chargement &agrave; ajouter
+{CFMADDCRED14}	Dur&eacute;e en ligne &agrave; ajouter
+{CFMADDCRED15}	AAAA-MM-JJ
+{CFMADDCRED16}	MB
+{CFMADDCRED17}	heure(s)
+{CFMADDCRED18}	Termin&eacute;
+{CFMADDCRED19}	Appuyer sur le bouton une seule fois seulement! 
+{CFMADDCRED20}	&ecirc;tes-vous sur d&#146ajouter des cr&eacute;dits?
+{CFMADDCRED21}	Unit&eacute; du trafic t&eacute;l&eacute;versement 
+{CFMADDCRED22}	Unit&eacute; du trafic total
+{CFMADDCRED23}	Trafic t&eacute;l&eacute;versement &agrave; ajouter
+{CFMADDCRED24}	Total trafic &agrave; ajouter
+{CFMADDCRED25}	Unit&eacute; de la dur&eacute;e en ligne
+
+// ACP + UCP Cr&eacute;dits ajout&eacute;s
+
+{CRDADDED0}	Cr&eacute;dits ajout&eacute;s
+{CRDADDED1}	Cr&eacute;dits ajout&eacute;s avec succ&egrave;s
+{CRDADDED2}	imprimer facture
+
+// ACP Ajouter Cr&eacute;dit
+
+{ADDMONEY0}	Ajouter Cr&eacute;dit
+{ADDMONEY1}	Nom de l&#146utilisateur
+{ADDMONEY2}	Mode de paiement
+{ADDMONEY3}	Prix total
+{ADDMONEY4}	Champ remarque sur la facture
+{ADDMONEY5}	Commentaire interne
+{ADDMONEY6}	Utiliser un montant n&eacute;gatif pour effacer
+{ADDMONEY7}	Termin&eacute;
+{ADDMONEY8}	Avertissement!
+{ADDMONEY9}	Chaque action est enregistr&eacute;e! 
+{ADDMONEY10}	liste des factures
+{ADDMONEY11}	Rapport du trafic
+{ADDMONEY12}	Esp&egrave;ce
+{ADDMONEY13}	Transfert banque
+{ADDMONEY14}	&ecirc;tes-vous s&ucirc;r d&#146ajouter de l&#146argent?
+
+// ACP Facturation Postpaid 
+
+{POSTPBILL0}	Facturation Postpaid 
+{POSTPBILL1}	Nom de l&#146utilisateur
+{POSTPBILL2}	Du 
+{POSTPBILL3}	&agrave;
+{POSTPBILL4}	Nom du service
+{POSTPBILL5}	Suivant >
+{POSTPBILL6}	liste des factures
+{POSTPBILL7}	Rapport du trafic
+{POSTPBILL8}	AAAA-MM-JJ
+
+// ACP Confirmer la facturation postpaid 
+
+{CFMPOSTPBL0}	Confirmer la facturation postpaid 
+{CFMPOSTPBL1}	Nom d&#146utilisateur
+{CFMPOSTPBL2}	De la date
+{CFMPOSTPBL3}	A la date
+{CFMPOSTPBL4}	Rapport du trafic
+{CFMPOSTPBL5}	Services utlis&eacute;s au calcul des prix
+{CFMPOSTPBL6}	Dur&eacute;e en ligne
+{CFMPOSTPBL7}	Nom du service
+{CFMPOSTPBL8}	Prix unitaire net
+{CFMPOSTPBL9}	Prix unitaire additionnel net
+{CFMPOSTPBL10}	Prix additionel net
+{CFMPOSTPBL11}	Mode de paiement
+{CFMPOSTPBL12}	Item description
+{CFMPOSTPBL13}	Prix net
+{CFMPOSTPBL14}	Prix total
+{CFMPOSTPBL15}	VAT
+{CFMPOSTPBL16}	Champ remarque sur la facture
+{CFMPOSTPBL17}	Commentaire interne
+{CFMPOSTPBL18}	Utiliser un montant n&eacute;gatif pour write off
+{CFMPOSTPBL19}	Termin&eacute;
+{CFMPOSTPBL20}	Des champs sont obligatoires!
+{CFMPOSTPBL21}	Esp&egrave;ce
+{CFMPOSTPBL22}	Transfert banque
+{CFMPOSTPBL23}	&ecirc;tes-vous s&ucirc;r de cr&eacute;er la facture?
+{CFMPOSTPBL24}	liste des factures
+
+// ACP Facture Postpaid est cr&eacute;ee
+
+{POSTPINVOK0}	Facturation Postpaid 
+{POSTPINVOK1}	Facture Postpaid est cr&eacute;e avec succ&egrave;s
+{POSTPINVOK2}	Imprimer la facture
+
+// ACP + UCP Rapport trafic
+
+{TRAFFREP0}	Rapport trafic
+{TRAFFREP1}	Date
+{TRAFFREP2}	Nom d&#146utilisateur
+{TRAFFREP3}	Dur&eacute;e en ligne
+{TRAFFREP4}	T&eacute;l&eacute;chargement
+{TRAFFREP5}	t&eacute;l&eacute;versement
+{TRAFFREP6}	Total
+
+// ACP + UCP Rapport trafic d&eacute;taill&eacute;
+
+{DETTRAFFREP0}	Rapport trafic d&eacute;taill&eacute;
+{DETTRAFFREP1}	Nom d&#146utilisateur
+{DETTRAFFREP2}	D&eacute;but
+{DETTRAFFREP3}	Fin
+{DETTRAFFREP4}	Dur&eacute;e en ligne
+{DETTRAFFREP5}	T&eacute;l&eacute;chargement
+{DETTRAFFREP6}	t&eacute;l&eacute;versement
+{DETTRAFFREP7}	Adresse IP 
+{DETTRAFFREP8}	Id de l&#146appelant
+{DETTRAFFREP9}	Session active
+{DETTRAFFREP10}	TOTAUX
+{DETTRAFFREP11}	Total
+{DETTRAFFREP12}	NAS
+{DETTRAFFREP13}	Remise
+{DETTRAFFREP14}	Dur&eacute;e<br>en ligne gratuite
+{DETTRAFFREP15}	T&eacute;l&eacute;chargement<br>gratuit
+{DETTRAFFREP16}	Upload<br>gratuit
+{DETTRAFFREP17}	Total<br>gratuit
+{DETTRAFFREP18}	AP
+
+// ACP + UCP Liste des factures
+
+{LSTINV0}	Liste des factures
+{LSTINV1}	Num&eacute;ro<br>facture
+{LSTINV2}	Date
+{LSTINV3}	Description
+{LSTINV4}	Cr&eacute;e par
+{LSTINV5}	Client
+{LSTINV6}	Prix
+{LSTINV7}	Balance
+{LSTINV8}	N/A
+{LSTINV9}	Limite de dur&eacute;e en ligne
+{LSTINV10}	Action
+{LSTINV11}	Commentaire
+{LSTINV12}	Transactions compl&egrave;tes
+{LSTINV13}	Transactions en instance
+{LSTINV14}	TOTAL
+{LSTINV15}	Transferts internes
+{LSTINV16}	Facture non pay&eacute;e
+{LSTINV17}	P&eacute;riode expir&eacute;
+{LSTINV18}	<b>C</b> - Cash, <b>T</b> - Bank transfer, <b>O</b> - Online payment, <b>I</b> - Internal transfer, <b>P</b> - Prepaid card
+{LSTINV19}	Available<br>DL/UL/total
+{LSTINV20}	Heures<br>ajout&eacute;es
+{LSTINV21}	Jours<br>ajout&eacute;s
+{LSTINV22}	h
+{LSTINV23}	recharges de carte
+{LSTINV24}	Days / expiration date
+{LSTINV25}	Total<br>DL/UL/ajout&eacute;
+{LSTINV26}	Dur&eacute;e en ligne<br>disponible
+{LSTINV27}	Expiration
+{LSTINV28}	Heures<br>ajout&eacute;es
+{LSTINV29}	Jours<br>ajout&eacute;s
+{LSTINV30}	Type<br>factures
+{LSTINV31}	RESUMES DE LA COMPTABILITE
+
+// ACP Editer facture
+
+{EDITINV0}	Editer facture
+{EDITINV1}	Informations facture
+{EDITINV2}	Num&eacute;ro de la facture
+{EDITINV3}	Date facture
+{EDITINV4}	Option paiement
+{EDITINV5}	Mode de paiement
+{EDITINV6}	Description
+{EDITINV7}	Prix unitaire
+{EDITINV8}	Montant
+{EDITINV9}	Prix
+{EDITINV10}	Pourcentage VAT 
+{EDITINV11}	VAT
+{EDITINV12}	Prix total
+{EDITINV13}	Paiement termin&eacute; le
+{EDITINV14}	Commentaire
+{EDITINV15}	Informations du cr&eacute;dit 
+{EDITINV16}	Nom de l&#146administrateur
+{EDITINV17}	Nom d&#146utilisateur
+{EDITINV18}	Trafic de t&eacute;l&eacute;chargement ajout&eacute;
+{EDITINV19}	Nouveau limite de t&eacute;l&eacute;chargement
+{EDITINV20}	Nouveau limite de t&eacute;l&eacute;versement 
+{EDITINV21}	Dur&eacute;e ajout&eacute;
+{EDITINV22}	Limite de la dur&eacute;e en ligne
+{EDITINV23}	Jours ajout&eacute;s
+{EDITINV24}	date d&#146expiration 
+{EDITINV25}	Mettre &agrave; jour la facture
+{EDITINV26}	Imprimer la facture
+{EDITINV27}	Balance
+{EDITINV28}	trafic de t&eacute;l&eacute;versement ajout&eacute;
+{EDITINV29}	Trafic total ajout&eacute;
+{EDITINV30}	Nouvelle limite totale
+{EDITINV31}	ID de la transaction de passerelle
+{EDITINV32}	Nom et Pr&eacute;nom
+{EDITINV33}	Adresse
+{EDITINV34}	Ville
+{EDITINV35}	Zip
+{EDITINV36}	Pays
+{EDITINV37}	Gouvernorat
+{EDITINV38}	AAAA-MM-JJ
+
+// ACP Changer type de service
+
+{CHGSRVADM0}	Changer service
+{CHGSRVADM1}	service actuel
+{CHGSRVADM2}	Nouveau service
+{CHGSRVADM3}	Termin&eacute;
+{CHGSRVADM4}	Pr&eacute;vu pour 
+
+// ACP Historique du service change
+
+{SRVHIST0}	Historique du service change
+{SRVHIST1}	demand&eacute; le
+{SRVHIST2}	demand&eacute; par
+{SRVHIST3}	demand&eacute; pour
+{SRVHIST4}	&eacute;tabli le
+{SRVHIST5}	Nom du service
+{SRVHIST6}	Statut
+
+// ACP retrouver des factures
+
+{FNDINV0}	Liste des factures
+{FNDINV1}	De la date
+{FNDINV2}	A la date
+{FNDINV3}	Du facture num&eacute;ro
+{FNDINV4}	Emis par
+{FNDINV5}	Emis &agrave;
+{FNDINV6}	Type de paiement
+{FNDINV7}	Soumettre
+{FNDINV8}	Toutes les transactions
+{FNDINV9}	Esp&egrave;ce
+{FNDINV10}	Transfert banque
+{FNDINV11}	Transfert interne
+{FNDINV12}	Recharge des cr&eacute;dits avec carte
+{FNDINV13}	(sans prefixe)
+{FNDINV14}	PayPal Website Payments Pro
+{FNDINV15}	V&eacute;rification PayPal Express 
+{FNDINV16}	ID de la transaction de passerelle de paiement
+{FNDINV17}	Commentaire
+{FNDINV18}	AAAA-MM-JJ
+{FNDINV19}	Transactions de
+{FNDINV20}	Factures seulement
+{FNDINV21}	Utilisateurs
+{FNDINV22}	Administrateurs
+{FNDINV23}	PayPal Website Payments Standard
+{FNDINV24}	Esp&egrave;ce
+{FNDINV25}	Authorize.Net
+{FNDINV26}	Au num&eacute;ro de facture
+{FNDINV27}	Type
+{FNDINV28}	Paiement DPS Express
+{FNDINV29}	2Checkout
+{FNDINV30}	Etats de paiement Post-pay&eacute; 
+{FNDINV31}	N&#146importe
+{FNDINV32}	Non pay&eacute;
+{FNDINV33}	P&eacute;riode de grâce expir&eacute;e
+{FNDINV34}	Propri&eacute;taire du compte
+
+// UCP Achat des cr&eacute;dits
+
+{BUYSRV0}	Achat des cr&eacute;dits
+{BUYSRV1}	Service actif
+{BUYSRV2}	Unit&eacute; du trafic de t&eacute;l&eacute;chargement
+{BUYSRV3}	Unit&eacute; de la date d&#146expiration 
+{BUYSRV4}	Cr&eacute;dits par unit&eacute;
+{BUYSRV5}	Montant
+{BUYSRV6}	Des champs sont obligatoires!
+{BUYSRV7}	Suivant >
+{BUYSRV8}	Unit&eacute; du trafic t&eacute;l&eacute;versement
+{BUYSRV9}	Unit&eacute; du trafic total
+{BUYSRV10}	Unit&eacute; de la dur&eacute;e en ligne
+
+// ACP G&eacute;n&eacute;rateur des cartes 
+
+{CARDGEN0}	G&eacute;n&eacute;rateur des cartes pr&eacute;pay&eacute;es
+{CARDGEN1}	Quantit&eacute;
+{CARDGEN2}	Secret
+{CARDGEN3}	Valeur brute de Gross card value
+{CARDGEN4}	Valable juqu&#146&agrave;
+{CARDGEN5}	Type de carte
+{CARDGEN6}	service associ&eacute;
+{CARDGEN7}	Limite de t&eacute;l&eacute;chargement 
+{CARDGEN8}	Limite de t&eacute;l&eacute;versement 
+{CARDGEN9}	Limite de dur&eacute;e en ligne
+{CARDGEN10}	Expiration
+{CARDGEN11}	Dur&eacute;e disponible depuis l&#146activation de la carte
+{CARDGEN12}	Des champs sont obligatoires
+{CARDGEN13}	G&eacute;n&eacute;rer des cartes
+{CARDGEN14}	Cartes
+{CARDGEN15}	(4-16 caract&egrave;res)
+{CARDGEN16}	AAA-MM-JJ
+{CARDGEN17}	Pr&eacute;pay&eacute; classique
+{CARDGEN18}	Recharger
+{CARDGEN19}	MB
+{CARDGEN20}	Heures
+{CARDGEN21}	D&eacute;fini par expiration
+{CARDGEN22}	Calcul&eacute; depuis l&#146activation de la carte
+{CARDGEN23}	Jours
+{CARDGEN24}	Limite totale
+{CARDGEN25}	Expiration
+{CARDGEN26}	Exige la v&eacute;rification
+{CARDGEN27}	Longueur PIN
+{CARDGEN28}	Longueur mot de passe
+{CARDGEN29}	Utilisation simultan&eacute;e
+{CARDGEN30}	Pr&eacute;fixe
+
+// ACP Statistiques carte
+
+{CARDSTAT0}	Statistiques carte
+{CARDSTAT1}	Statistiques globales
+{CARDSTAT2}	Total des S&eacute;ries g&eacute;n&eacute;r&eacute;es
+{CARDSTAT3}	Total des Cartes g&eacute;n&eacute;r&eacute;es
+{CARDSTAT4}	Statistiques des recharge des cartes
+{CARDSTAT5}	S&eacute;ries g&eacute;n&eacute;r&eacute;es
+{CARDSTAT6}	Cartes g&eacute;n&eacute;r&eacute;es
+{CARDSTAT7}	Valeur totale
+{CARDSTAT8}	Cartes non utilis&eacute;es
+{CARDSTAT9}	Cartes utilis&eacute;es
+{CARDSTAT10}	Valeur non utilis&eacute;e
+{CARDSTAT11}	Valeur utilis&eacute;e
+{CARDSTAT12}	Statistiques des cartes pr&eacute;pay&eacute;es classiques
+{CARDSTAT13}	S&eacute;ries g&eacute;n&eacute;r&eacute;es
+{CARDSTAT14}	Cartes g&eacute;n&eacute;r&eacute;es
+{CARDSTAT15}	Valeur totale
+
+// ACP Lot des factures postpaid 
+
+{BATCHBILL0}	G&eacute;n&eacute;rer des factures postpaid 
+{BATCHBILL1}	De la date
+{BATCHBILL2}	A la date
+{BATCHBILL3}	Suivant >
+{BATCHBILL4}	S&eacute;lectionner la p&eacute;riode de facturation
+{BATCHBILL5}	AAAA-MM-JJ
+{BATCHBILL6}	Type de paiement
+{BATCHBILL7}	Esp&egrave;ce
+{BATCHBILL8}	Transfert banque
+{BATCHBILL9}	Groupe d&#146utilisateur
+
+// ACP confirmer Lot des factures 
+
+{CFMBATCHBILL0}	Confirmer la cr&eacute;ation des factures
+{CFMBATCHBILL1}	Termin&eacute;
+{CFMBATCHBILL2}	G&eacute;n&eacute;rer des factures postpaid 
+{CFMBATCHBILL3}	Cliquer le bouton en bas pour g&eacute;n&eacute;rer les factures pour TOUS LES UTILISATEURS POSTPAID!
+{CFMBATCHBILL4}	De la date
+{CFMBATCHBILL5}	A la date
+{CFMBATCHBILL6}	Service
+{CFMBATCHBILL7}	Groupe(s) d&#146utilisateurs
+
+// UCP Changer type de service
+
+{CHGSRVUSR0}	Changer service
+{CHGSRVUSR1}	Service actuel
+{CHGSRVUSR2}	Nouveau service
+{CHGSRVUSR3}	Suivant >
+
+// UCP S&eacute;lectionner m&eacute;thode de paiement
+
+{SELPM0}	S&eacute;lectionner m&eacute;thode de paiement
+{SELPM1}	Vous &ecirc;tes sur le point d&#146acheter le service suivant
+{SELPM2}	Nom du service
+{SELPM3}	Montant
+{SELPM4}	Prix total
+{SELPM5}	Suivant >
+{SELPM6}	M&eacute;thodes de paiement valables
+{SELPM7}	Carte cr&eacute;dit
+{SELPM8}	PayPal
+{SELPM9}	Interne
+
+// UCP Annuler le service change
+
+{CFMCCLCHGSVC0}	Annuler service change
+{CFMCCLCHGSVC1}	Vous &ecirc;tes sur le point d&#146annuler un service change
+{CFMCCLCHGSVC2}	Annuler service changer
+
+// UCP Confirmer le service change
+
+{CFMCHGSVC0}	Confirmer le service change
+{CFMCHGSVC1}	Vous &ecirc;tes sur le point de changer le service actuel
+{CFMCHGSVC2}	Nom du nouveau service
+{CFMCHGSVC3}	Date demand&eacute;e
+{CFMCHGSVC4}	Pr&eacute;vu &agrave; la date
+{CFMCHGSVC5}	Termin&eacute;
+
+// ACP confirmer Supprimer Administrateur 
+
+{CFMDELMAN0}	Message syst&egrave;me
+{CFMDELMAN1}	Supprimer Administrateur 
+{CFMDELMAN2}	Supprimer Administrateur
+
+// ACP confirmer Supprimer service
+
+{CFMDELSVC0}	Message syst&egrave;me
+{CFMDELSVC1}	Supprimer service
+{CFMDELSVC2}	Supprimer service
+
+// ACP confirmer Supprimer IAS
+
+{CFMDELIAS0}	Message syst&egrave;me
+{CFMDELIAS1}	Supprimer le service d&#146acc&egrave;s instantan&eacute;
+{CFMDELIAS2}	Supprimer
+
+// ACP confirmer Supprimer utilisateur 
+
+{CFMDELUSR0}	Message syst&egrave;me
+{CFMDELUSR1}	Supprimer un utilisateur 
+{CFMDELUSR2}	Supprimer un utilisateur 
+
+// ACP Confirmer g&eacute;n&eacute;rer des cartes
+
+{CFMCARDGEN0}	Confirmer g&eacute;n&eacute;rer des cartes
+{CFMCARDGEN1}	Vous &ecirc;tes sur le bout de g&eacute;n&eacute;rer
+{CFMCARDGEN2}	Cartes pr&eacute;pay&eacute;es
+{CFMCARDGEN3}	Informations g&eacute;n&eacute;rales de la carte
+{CFMCARDGEN4}	Type de carte
+{CFMCARDGEN5}	Valeur nette
+{CFMCARDGEN6}	Valable jusqu&#146&agrave;
+{CFMCARDGEN7}	Donn&eacute;es du service
+{CFMCARDGEN8}	Nom du service
+{CFMCARDGEN9}	Limite de t&eacute;l&eacute;chargement
+{CFMCARDGEN10}	Limite de t&eacute;l&eacute;versement 
+{CFMCARDGEN11}	Limite de la dur&eacute;e en ligne
+{CFMCARDGEN12}	Expiration
+{CFMCARDGEN13}	&ecirc;tes-vous sur de faire ceci?
+{CFMCARDGEN14}	G&eacute;n&eacute;rer des cartes
+{CFMCARDGEN15}	Appuyer su le bouton une seule fois seulement!
+{CFMCARDGEN16}	Limite du trafic total
+
+// ACP Liste des administrateurs
+
+{LSTMNGR0}	Liste des administrateurs
+{LSTMNGR1}	Nom de l&#146administrateur
+{LSTMNGR2}	Pr&eacute;nom
+{LSTMNGR3}	Balance
+{LSTMNGR4}	Commentaire
+{LSTMNGR5}	Action
+{LSTMNGR6}	Actif
+{LSTMNGR7}	D&eacute;sactiv&eacute;
+{LSTMNGR8}	TOTAUX
+{LSTMNGR9}	Activer 
+{LSTMNGR10}	D&eacute;sactiver 
+{LSTMNGR11}	Supprimer 
+{LSTMNGR12}	Nom
+
+// ACP liste NAS
+
+{LSTNAS0}	Liste NAS
+{LSTNAS1}	Nom NAS 
+{LSTNAS2}	Adresse IP 
+{LSTNAS3}	Type
+{LSTNAS4}	Description
+{LSTNAS5}	Action
+{LSTNAS6}	Supprimer 
+
+// ACP list AP
+
+{LSTAP0}	Liste des points d&#146acc&agrave;s
+{LSTAP1}	Nom
+{LSTAP2}	Adresse IP
+{LSTAP3}	Mode d&#146acc&agrave;s
+{LSTAP4}	Description
+{LSTAP5}	Action
+{LSTAP6}	Activer
+{LSTAP7}	D&eacute;sactiver
+{LSTAP8}	Supprimer
+{LSTAP9}	Activ&eacute;
+{LSTAP10}	D&eacute;sactiv&eacute;
+
+// ACP NOUVEAU AP
+
+{NEWAP0}	Nouveau point d&#146acc&agrave;s
+{NEWAP1}	Activer
+{NEWAP2}	Nom
+{NEWAP3}	Adresse IP
+{NEWAP4}	Mode d&#146acc&agrave;s
+{NEWAP5}	SNMP
+{NEWAP6}	Mikrotik API
+{NEWAP7}	Communit&eacute; SNMP 
+{NEWAP8}	Nom d&#146utilisateur API 
+{NEWAP9}	Mot de passe API 
+{NEWAP10}	Description
+{NEWAP11}	Les champs sont obligatoires!
+{NEWAP12}	Enregistrer AP
+
+/ ACP Editer AP
+
+{EDITAP0}	Editer le point d&#146acc&agrave;s
+{EDITAP1}	Activer
+{EDITAP2}	Nom
+{EDITAP3}	Adresse IP 
+{EDITAP4}	Mode d&#146acc&agrave;s
+{EDITAP5}	SNMP
+{EDITAP6}	Mikrotik API
+{EDITAP7}	Communit&eacute; SNMP 
+{EDITAP8}	Nom d&#146utilisateur API 
+{EDITAP9}	Mot de passe API 
+{EDITAP10}	Description
+{EDITAP11}	Les champs sont obligatoires!
+{EDITAP12}	Mettre &agrave; jour AP
+{EDITAP13}	Supprimer
+
+// ACP confirmer supprimer AP
+
+{CFMDELAP0}	Message syst&agrave;me
+{CFMDELAP1}	Supprimer AP
+{CFMDELAP2}	SUpprimer AP
+
+// ACP list IP pools
+
+{LSTPOOL0}	Liste des IP pools
+{LSTPOOL1}	Nom Pool 
+{LSTPOOL2}	Adresse du d&eacute;but
+{LSTPOOL3}	Adresse de la fin
+{LSTPOOL4}	Pool suivant
+{LSTPOOL5}	Description
+{LSTPOOL6}	Action
+{LSTPOOL7}	Supprimer
+{LSTPOOL8}	Type
+
+// ACP liste CMTS
+
+{LSTCMTS0}	Liste CMTS
+{LSTCMTS1}	Action
+{LSTCMTS2}	Supprimer
+{LSTCMTS3}	Nom
+{LSTCMTS4}	Adresse IP 
+{LSTCMTS5}	Communit&eacute;
+{LSTCMTS6}	Description
+
+// ACP liste des services
+
+{LSTSRV0}	Liste des services
+{LSTSRV1}	Nom du service
+{LSTSRV2}	Prix brut
+{LSTSRV3}	IP pool
+{LSTSRV4}	Taux de t&eacute;l&eacute;chargement<br>(kbit/s)
+{LSTSRV5}	Taux de t&eacute;l&eacute;versement <br>(kbit/s)
+{LSTSRV6}	Limite<br>t&eacute;l&eacute;chargement
+{LSTSRV7}	Limite<br>t&eacute;l&eacute;versement
+{LSTSRV8}	Limite<br>expiration
+{LSTSRV9}	Limite<br>dur&eacute;e en ligne
+{LSTSRV10}	Action
+{LSTSRV11}	Actif
+{LSTSRV12}	D&eacute;sactiv&eacute;
+{LSTSRV13}	Activer les services
+{LSTSRV14}	D&eacute;sactiver les services
+{LSTSRV15}	Supprimer les services
+{LSTSRV16}	Limite<br>trafic total
+{LSTSRV17}	Service suivant
+{LSTSRV18}	T&eacute;l&eacute;chargement Cisco<br>policy map 
+{LSTSRV19}	t&eacute;l&eacute;versement Cisco<br>policy map
+{LSTSRV20}	Next daily<br>service 
+
+// ACP list small service history
+
+{LSTSRVHISTSM0}		Services utilis&eacute;s
+{LSTSRVHISTSM1}		Date
+{LSTSRVHISTSM2}		Nom du service
+{LSTSRVHISTSM3}		Du
+{LSTSRVHISTSM4}		To time
+{LSTSRVHISTSM5}		Total download<br>/ plus quota
+{LSTSRVHISTSM6}		Total t&eacute;l&eacute;versement<br>/ plus quota
+{LSTSRVHISTSM7}		Dur&eacute;e en ligne
+{LSTSRVHISTSM8}		Prix net
+{LSTSRVHISTSM9}		VAT
+{LSTSRVHISTSM10}	Prix
+
+// ACP S&eacute;ries de liste des cartes
+
+{LSTCARDSER0}	S&eacute;ries de liste des cartes
+{LSTCARDSER1}	S&eacute;ries
+{LSTCARDSER2}	Type de carte
+{LSTCARDSER3}	Cr&eacute;e le
+{LSTCARDSER4}	Valable jusqu&#146&agrave;
+{LSTCARDSER5}	Valeur brut<br>carte
+{LSTCARDSER6}	Quantit&eacute;
+{LSTCARDSER7}	Nom du service
+{LSTCARDSER8}	Download limit<br>(MB)
+{LSTCARDSER9}	t&eacute;l&eacute;versement limit<br>(MB)
+{LSTCARDSER10}	Dur&eacute;e en ligne<br>limite
+{LSTCARDSER11}	Dur&eacute;e disponible<br>depuis activation
+{LSTCARDSER12}	CSV<br>export
+{LSTCARDSER13}	Action
+{LSTCARDSER14}	Tous actif
+{LSTCARDSER15}	Tous revoqu&eacute;s
+{LSTCARDSER16}	Partiellement revoqu&eacute;s
+{LSTCARDSER17}	Revoquer des s&eacute;ries
+{LSTCARDSER18}	Activer des s&eacute;ries
+{LSTCARDSER19}	Supprimer des s&eacute;ries
+{LSTCARDSER20}	Limite <br>trafic total(MB)
+{LSTCARDSER21}	CSV
+{LSTCARDSER22}	PDF<br>export
+{LSTCARDSER23}	PDF
+
+// ACP list refill cards
+
+{LSTRFL0}	List refill cards
+{LSTRFL1}	Action
+{LSTRFL2}	Activer selectionn&eacute;
+{LSTRFL3}	Revoquer selectionn&eacute;
+{LSTRFL4}	Supprimer selectionn&eacute;
+{LSTRFL5}	Actif
+{LSTRFL6}	Expir&eacute;
+{LSTRFL7}	Revoqu&eacute;
+{LSTRFL8}	PIN
+{LSTRFL9}	S&eacute;ries
+{LSTRFL10}	Activ&eacute; par
+{LSTRFL11}	Activ&eacute; le
+{LSTRFL12}	Expiration
+{LSTRFL13}	Valeur<br>brut de la carte
+{LSTRFL14}	G&eacute;n&eacute;r&eacute; le
+
+// ACP Nouveau NAS
+
+{NEWNAS0}	Nouveau NAS
+{NEWNAS1}	Nom NAS 
+{NEWNAS2}	Adresse IP 
+{NEWNAS3}	Type
+{NEWNAS4}	Secret
+{NEWNAS5}	Description
+{NEWNAS6}	Des champs sont obligatoires!
+{NEWNAS7}	Ajouter NAS
+{NEWNAS8}	Mot de passe
+{NEWNAS9}	Pour Mikrotik, Chillispot, Cisco
+{NEWNAS10}	Pour StarOS seulement
+{NEWNAS11}	Support de la largeur de bande Cisco 
+{NEWNAS12}	Rien
+{NEWNAS13}	Limite taux
+{NEWNAS14}	Policy map
+{NEWNAS15}	Nom d&#146utilisateur API 
+{NEWNAS16}	Mot de passe API 
+{NEWNAS17}	Mikrotik
+{NEWNAS18}	Activer Mikrotik API
+
+// ACP Editer NAS
+
+{EDITNAS0}	Editer NAS
+{EDITNAS1}	Nom NAS 
+{EDITNAS2}	Adresse IP 
+{EDITNAS3}	Type
+{EDITNAS4}	Secret
+{EDITNAS5}	Description
+{EDITNAS6}	Des champs sont obligatoires!
+{EDITNAS7}	Mettre &agrave; jour NAS
+{EDITNAS8}	Supprimer NAS
+{EDITNAS9}	Mot de passe
+{EDITNAS10}	Pour Mikrotik, Chillispot, Cisco
+{EDITNAS11}	Pour StarOS seulement
+{EDITNAS12}	Cisco bandwidth support
+{EDITNAS13}	Rien
+{EDITNAS14}	limite des taux
+{EDITNAS15}	Policy map
+{EDITNAS16}	Nom d&#146utilisateur API 
+{EDITNAS17}	Mot de passe API 
+{EDITNAS18}	Mikrotik
+{EDITNAS19}	Activer Mikrotik API
+
+// ACP confirmer Supprimer NAS
+
+{CFMDELNAS0}	Message syst&egrave;me
+{CFMDELNAS1}	Supprimer NAS
+{CFMDELNAS2}	Supprimer NAS
+
+// ACP new IP pool
+
+{NEWPOOL0}	Nouveau IP pool
+{NEWPOOL1}	Nom du Pool
+{NEWPOOL2}	Premier IP
+{NEWPOOL3}	Dernier IP
+{NEWPOOL4}	Pool suivant
+{NEWPOOL5}	Description
+{NEWPOOL6}	Des champs sont obligatoires!
+{NEWPOOL7}	Enregistrer pool
+{NEWPOOL8}	Type
+{NEWPOOL9}	DOCSIS
+{NEWPOOL10}	RADIUS
+
+// ACP edit IP pool
+
+{EDITPOOL0}	Editer IP pool
+{EDITPOOL1}	Nom pool 
+{EDITPOOL2}	Premier IP
+{EDITPOOL3}	dernier IP
+{EDITPOOL4}	Pool suivant
+{EDITPOOL5}	Description
+{EDITPOOL6}	Des champs sont obligatoires!
+{EDITPOOL7}	Mettre &agrave; jour pool
+{EDITPOOL8}	Supprimer
+{EDITPOOL9}	Type
+
+// ACP confirm delete IP pool
+
+{CFMDELPOOL0}	Message syst&agrave;me
+{CFMDELPOOL1}	Supprimer IP pool
+{CFMDELPOOL2}	Supprimer IP pool
+
+// ACP new CMTS
+
+{NEWCMTS0}	Nouveau CMTS
+{NEWCMTS1}	Nom
+{NEWCMTS2}	Adresse IP
+{NEWCMTS3}	Communit&eacute; SNMP 
+{NEWCMTS4}	Description
+{NEWCMTS5}	Des champs sont obligatoires!
+{NEWCMTS6}	Enregistrer CMTS
+
+// ACP edit CMTS
+
+{EDITCMTS0}	Editer CMTS
+{EDITCMTS1}	Nom
+{EDITCMTS2}	Adresse IP 
+{EDITCMTS3}	Communit&eacute; SNMP 
+{EDITCMTS4}	Description
+{EDITCMTS5}	Des champs sont obligatoires!
+{EDITCMTS6}	Mettre &agrave; jour CMTS
+{EDITCMTS7}	Supprimer
+
+// ACP confirm delete CMTS
+
+{CFMDELCMTS0}	Message syst&agrave;me
+{CFMDELCMTS1}	Supprimer CMTS
+{CFMDELCMTS2}	Supprimer CMTS
+
+// ACP Nouveau administrateur
+
+{NEWMGR0}	Nouveau administrateur
+{NEWMGR1}	Nom de l&#146administrateur
+{NEWMGR2}	Activer administarteur
+{NEWMGR3}	Mot de passe
+{NEWMGR4}	Confirmer mot de passe
+{NEWMGR5}	Pr&eacute;nom
+{NEWMGR6}	Num&eacute;ro de t&eacute;l&eacute;phone
+{NEWMGR7}	Num&eacute;ro de portable
+{NEWMGR8}	Adresse
+{NEWMGR9}	Ville
+{NEWMGR10}	ZIP
+{NEWMGR11}	Commentaire
+{NEWMGR12}	(4-32 caract&egrave;res)
+{NEWMGR13}	Permissions
+{NEWMGR14}	Liste des utilisateurs
+{NEWMGR15}	Cr&eacute;er des utilisateurs
+{NEWMGR16}	Editer des utilisateurs
+{NEWMGR17}	supprimer des utilisateurs
+{NEWMGR18}	List own invoices
+{NEWMGR19}	Liste de toutes les factures
+{NEWMGR20}	Editer des factures
+{NEWMGR21}	Email
+{NEWMGR22}	Autoriser la balance n&eacute;gative
+{NEWMGR23}	Liste des administrateurs
+{NEWMGR24}	Cr&eacute;er des  administrateurs
+{NEWMGR25}	Editer des  administrateurs
+{NEWMGR26}	Supprimer des  administrateurs
+{NEWMGR27}	Liste des utilisateurs en ligne
+{NEWMGR28}	Logout users
+{NEWMGR29}	Fonctions de la facturation
+{NEWMGR30}	Rapport trafic
+{NEWMGR31}	Syst&egrave;mes carte & IAS
+{NEWMGR32}	Liste des services
+{NEWMGR33}	Cr&eacute;er des services
+{NEWMGR34}	Editer des services
+{NEWMGR35}	Supprimer des services
+{NEWMGR36}	V&eacute;rifier tout
+{NEWMGR37}	Effacer tiout
+{NEWMGR38}	des champs sont obligatoires!
+{NEWMGR39}	Ajouter un administrateur
+{NEWMGR40}	Nom
+{NEWMGR41}	Acc&egrave;der tous les utilisateurs
+{NEWMGR42}	Informations g&eacute;n&eacute;rales
+{NEWMGR43}	Nom de la soci&eacute;t&eacute;
+{NEWMGR44}	Pays
+{NEWMGR45}	Gouvernorat
+{NEWMGR46}	VId AT 
+{NEWMGR47}	Autoriser les prix reduits
+{NEWMGR48}	Editer les donn&eacute;es priviligi&eacute;es d&#146utilisateur
+{NEWMGR49}	Activer write off
+{NEWMGR50}	Maintenir APs
+{NEWMGR51}	Rapport de connexion
+{NEWMGR52}	Afficher les totaux des factures
+
+// ACP Nouveau service
+
+{NEWSRV0}	Nouveau service
+{NEWSRV1}	Param&egrave;tres fondamentaux
+{NEWSRV2}	Nom du service
+{NEWSRV3}	Activer service
+{NEWSRV4}	Type de service
+{NEWSRV5}	Pr&eacute;pay&eacute; r&eacute;gulier
+{NEWSRV6}	Carte pr&eacute;pay&eacute; ou IAS
+{NEWSRV7}	Postpaid
+{NEWSRV8}	Email seulement
+{NEWSRV9}	Limite octets t&eacute;l&eacute;charg&eacute;s
+{NEWSRV10}	Limite octets t&eacute;l&eacute;versement  
+{NEWSRV11}	Time limit mode
+{NEWSRV12}	Limite expiration
+{NEWSRV13}	Limit online time
+{NEWSRV14}	No time limits
+{NEWSRV15}	quota de t&eacute;l&eacute;chargement par jour
+{NEWSRV16}	quota de t&eacute;l&eacute;versement par jour
+{NEWSRV17}	quota de la dur&eacute;e par jour
+{NEWSRV18}	Fixer les d&eacute;bits (DL / UL)
+{NEWSRV19}	Activer le mode burst 
+{NEWSRV20}	Limite Burst (DL / UL)
+{NEWSRV21}	Seuil Burst (DL / UL)
+{NEWSRV22}	Dur&eacute;e Burst (DL / UL)
+{NEWSRV23}	Nom IP pool 
+{NEWSRV24}	Octets
+{NEWSRV25}	(0 - pas de quota de t&eacute;l&eacute;chargement)
+{NEWSRV26}	(0 - pas de quota de t&eacute;l&eacute;versement )
+{NEWSRV27}	(HH:MM:SS)
+{NEWSRV28}	(00:00:00 - pas de quota dur&eacute;e)
+{NEWSRV29}	kbit/s
+{NEWSRV30}	(0 - pas de limite)
+{NEWSRV31}	secondes
+{NEWSRV32}	D&eacute;finition prix
+{NEWSRV33}	Postpaid price calculation
+{NEWSRV34}	Trafic de t&eacute;l&eacute;chargement
+{NEWSRV35}	trafic de t&eacute;l&eacute;versement 
+{NEWSRV36}	Dur&eacute;e en ligne
+{NEWSRV37}	Montant mensuel
+{NEWSRV38}	Mettre &agrave; jour les compteurs si la date a &eacute;t&eacute; expir&eacute;e
+{NEWSRV39}	Activer les cr&eacute;dites additionnels
+{NEWSRV40}	Taux VAT 
+{NEWSRV41}	Prix net brut
+{NEWSRV42}	Prix unitaire brut
+{NEWSRV43}	Prix unitaire additionnel net
+{NEWSRV44}	Prix unitaire additionnel brut
+{NEWSRV45}	VAT
+{NEWSRV46}	Mode de l&#146addition de date
+{NEWSRV47}	Mettre &agrave; jour la date d&#146expiration
+{NEWSRV48}	Prolonger la date d&#146expiration
+{NEWSRV49}	Mode de l&#146addition du trafic
+{NEWSRV50}	Mettre &agrave; jour les compteurs
+{NEWSRV51}	Additif
+{NEWSRV52}	Unit&eacute; de la date d&#146expiration 
+{NEWSRV53}	Unit&eacute; du trafic de t&eacute;l&eacute;chargement
+{NEWSRV54}	Montant de base minimal
+{NEWSRV55}	x N Unit&eacute; dur&eacute;e 
+{NEWSRV56}	x N Unit&eacute; trafic
+{NEWSRV57}	MB
+{NEWSRV58}	unit&eacute;(s)
+{NEWSRV59}	Des champs sont obligatoires!
+{NEWSRV60}	Store service
+{NEWSRV61}	Priorit&eacute;
+{NEWSRV62}	Entr&eacute;e de la liste d&#146acc&egrave;s
+{NEWSRV63}	Limit total traffic
+{NEWSRV64}	Quota total par jour
+{NEWSRV65}	(0 - pas de quota total)
+{NEWSRV66}	Unit&eacute; du trafic du t&eacute;l&eacute;versement 
+{NEWSRV67}	Unit&eacute; du trafic total
+{NEWSRV68}	service suivant
+{NEWSRV69}	Disponible en UCP
+{NEWSRV70}	Renouveller automatiquement
+{NEWSRV71}	Montant additionnel minimal
+{NEWSRV72}	Initial
+{NEWSRV73}	Cisco policy map (DL)
+{NEWSRV74}	Cisco policy map (UL)
+{NEWSRV75}	(Cisco seulement)
+{NEWSRV76}	Unit&eacute; de la dur&eacute;e en ligne
+{NEWSRV77}	Mode d&#146addition de dur&eacute;e
+{NEWSRV78}	Mettre &agrave; jour la dur&eacute;e en ligne
+{NEWSRV79}	Prolonger la dur&eacute;e en ligne
+{NEWSRV80}	NASs autoris&eacute;s
+{NEWSRV81}	Tout
+{NEWSRV82}	Rien
+{NEWSRV83}	Le service journalier prochain
+{NEWSRV84}	Disponible pour les administrateurs
+{NEWSRV85}	Attributs clients RADIUS
+{NEWSRV86}	Prolonger la date d&#146expiration avec correction
+{NEWSRV87}	G&eacute;n&eacute;rer le fichier de d&eacute;marrage TFTP  
+{NEWSRV88}	CM Configuration CM avanc&eacute;e
+{NEWSRV90}	Carry over remaining MBs
+{NEWSRV91}	Unit&eacute; du trafic additionnel
+{NEWSRV92}	Ignorer l&#146adresse IP statique
+
+// ACP Utilisateurs RADIUS en ligne
+
+{ONLINEUSR0}	Utilisateurs en ligne
+{ONLINEUSR1}	Nom de l&#146utilisateur
+{ONLINEUSR2}	Heure de d&eacute;but
+{ONLINEUSR3}	Dur&eacute;e en ligne
+{ONLINEUSR4}	T&eacute;l&eacute;chargement
+{ONLINEUSR5}	t&eacute;l&eacute;versement
+{ONLINEUSR6}	Adresse IP 
+{ONLINEUSR7}	Id de l&#146appelant
+{ONLINEUSR8}	NAS
+{ONLINEUSR9}	Action
+{ONLINEUSR10}	D&eacute;connecter des utilisateurs
+{ONLINEUSR11}	Remise
+{ONLINEUSR12}	Fermer les sessions
+{ONLINEUSR13}	Filtre
+{ONLINEUSR14}	Nom d&#146utilisateur
+{ONLINEUSR15}	Groupe
+{ONLINEUSR16}	AP
+{ONLINEUSR17}	Signal<br>(dBm)
+{ONLINEUSR18}	SNR (dB)
+{ONLINEUSR19}	CCQ (%)
+
+// ACP CM en ligne
+
+{ONLINECM0}	Câbles modems Registered
+{ONLINECM1}	Nom d&#146utilisateur
+{ONLINECM2}	CMTS
+{ONLINECM3}	Nom d&#146utilisateur
+{ONLINECM4}	Groupe
+{ONLINECM5}	Upstream
+{ONLINECM6}	Probl&agrave;me signal
+{ONLINECM7}	Adresse MAC CM
+{ONLINECM8}	Adresse IP CM
+{ONLINECM9}	Adresse IP CPE
+{ONLINECM10}	CMTS
+{ONLINECM11}	Actif
+{ONLINECM12}	Expir&eacute;
+{ONLINECM13}	desactiv&eacute;
+{ONLINECM14}	Action
+{ONLINECM15}	Initialiser CM
+{ONLINECM16}	Downstream<br>SNR (dB)
+{ONLINECM17}	Puissance TX <br>(dB/&micro;V)
+{ONLINECM18}	Puissance RX <br>(dB/&micro;V)
+{ONLINECM19}	Ping time<br>(ms)
+{ONLINECM20}	Upstream
+{ONLINECM21}	Groupe
+
+// ACP R&eacute;voquer la carte
+
+{RVKCARD0}	R&eacute;voquer la carte
+{RVKCARD1}	Num&eacute;ro de la carte
+{RVKCARD2}	Des champs sont obligatoires!
+{RVKCARD3}	R&eacute;voquer
+{RVKCARD4}	&ecirc;tes-vous sur de r&eacute;voquer la carte?
+
+// ACP Trouver des informations du trafic
+
+{TRFFLTR0}	Trouver des informations du trafic
+{TRFFLTR1}	Nom d&#146utilisateur
+{TRFFLTR2}	Adresse IP 
+{TRFFLTR3}	ID de la station appel&eacute; 
+{TRFFLTR4}	(Nom d&#146utilisateur, MAC, Num&eacute;ro de la carte)
+{TRFFLTR5}	(MAC, IP)
+{TRFFLTR6}	Afficher le rapport
+{TRFFLTR7}	Utiliser l&#146intervalle s&eacute;lectionn&eacute;
+{TRFFLTR8}	Les Jokers ne sont pas autoris&eacute;s!
+{TRFFLTR9}	De la date
+{TRFFLTR10}	A la date
+{TRFFLTR11}	AAAA-MM-JJ
+
+// ACP trouver R&eacute;sum&eacute; du trafic
+
+{TRFSUMFLTR0}	R&eacute;sum&eacute; du trafic
+{TRFSUMFLTR1}	Du
+{TRFSUMFLTR2}	Au
+{TRFSUMFLTR3}	Afficher le rapport
+{TRFSUMFLTR4}	AAAA-MM-JJ
+
+// ACP R&eacute;sum&eacute; du trafic
+
+{TRFSUM0}	R&eacute;sum&eacute; du trafic
+{TRFSUM1}	Nom d&#146utilisateur
+{TRFSUM2}	T&eacute;l&eacute;chargement
+{TRFSUM3}	t&eacute;l&eacute;versement
+{TRFSUM4}	Total
+{TRFSUM5}	Dur&eacute;e en ligne
+{TRFSUM6}	Du
+{TRFSUM7}	Au
+{TRFSUM8}	Exporter &agrave; CSV
+{TRFSUM9}	Nom
+{TRFSUM10}	Pr&eacute;nom
+
+// ACP Informations syst&egrave;me 
+
+{SYSINFO0}	Informations syst&egrave;me 
+{SYSINFO1}	D&eacute;tails du licence
+{SYSINFO2}	Licence NIC
+{SYSINFO3}	Licence expire le
+{SYSINFO4}	Evolutif jusqu&#146&agrave;
+{SYSINFO5}	Nombre Maximal des comptes enregistr&eacute;s 
+{SYSINFO6}	Nombre maximal de NASs 
+{SYSINFO7}	Syst&egrave;me des cartes pr&eacute;pay&eacute;es et module IAS
+{SYSINFO8}	Module CTS
+{SYSINFO9}	Module Cisco
+{SYSINFO10}	Module DOCSIS 
+{SYSINFO11}	Nombre maximal des comptes DOCSIS 
+{SYSINFO12}	Nombre maximal de CMTS
+
+// ACP statistiques du syst&egrave;me
+
+{SYSSTATS0}	Statistiques du syst&agrave;me
+{SYSSTATS1}	Statistiques g&eacute;n&eacute;raux
+{SYSSTATS2}	Comptes totaux
+{SYSSTATS3}	Comptes RADIUS 
+{SYSSTATS4}	Comptes DOCSIS 
+{SYSSTATS5}	Comptes r&eacute;guliers 
+{SYSSTATS6}	Comptes MAC Hotspot
+{SYSSTATS7}	Comptes ACL Mikrotik 
+{SYSSTATS8}	ACL ACL StarOS 
+{SYSSTATS9}	Comptes carte
+{SYSSTATS10}	Comptes IAS 
+{SYSSTATS11}	Statistiques RADIUS
+ 
+// ACP + UCP erreur syst&egrave;me
+
+{SYSERR0}	System error
+
+// ACP + UCP erreur syst&egrave;me
+
+{SYSMSG0}	Message syst&egrave;me
+
+// UCP saisir le num&eacute;ro de la carte
+
+{ENTCRDNUM0}	Redeem voucher
+{ENTCRDNUM1}	Num&eacute;ro carte
+{ENTCRDNUM2}	Des champs sont obligatoires!
+{ENTCRDNUM3}	Soumettre
+
+// UCP Changer le mot de passe
+
+{CHGPSW0}	Changer le mot de passe
+{CHGPSW1}	Ancien mot de passe
+{CHGPSW2}	Nouveau mot de passe
+{CHGPSW3}	Confirmer le nouveau mot de passe
+{CHGPSW4}	(4-32 caract&egrave;res)
+{CHGPSW5}	Des champs sont obligatoires!
+{CHGPSW6}	Soumettre
+
+// ACP Editer service
+
+{EDITSRV0}	Editer service
+{EDITSRV1}	Param&egrave;tres fondamentaux
+{EDITSRV2}	Nom du service
+{EDITSRV3}	Activer service
+{EDITSRV4}	Type de service
+{EDITSRV5}	Pr&eacute;pay&eacute; r&eacute;gulier
+{EDITSRV6}	Carte pr&eacute;pay&eacute; ou IAS
+{EDITSRV7}	Postpaid
+{EDITSRV8}	Email seulement
+{EDITSRV9}	Limite des octets t&eacute;l&eacute;charg&eacute;s
+{EDITSRV10}	Limite  des octets t&eacute;l&eacute;vers&eacute;s
+{EDITSRV11}	mode de limite dur&eacute;e
+{EDITSRV12}	Expiration de la limite
+{EDITSRV13}	Limiter la dur&eacute;e en ligne
+{EDITSRV14}	Pas de limite de dur&eacute;e
+{EDITSRV15}	quota de t&eacute;l&eacute;chargement par jour
+{EDITSRV16}	quota de t&eacute;l&eacute;versement par jour
+{EDITSRV17}	quota de dur&eacute;e par jour
+{EDITSRV18}	Fixer le d&eacute;bit (DL / UL)
+{EDITSRV19}	Activer le mode burst 
+{EDITSRV20}	Limite Burst (DL / UL)
+{EDITSRV21}	Seuil Burst (DL / UL)
+{EDITSRV22}	Dur&eacute;e Burst (DL / UL)
+{EDITSRV23}	Nom IP pool 
+{EDITSRV24}	Octets
+{EDITSRV25}	(0 - pas de quota de t&eacute;l&eacute;chargement)
+{EDITSRV26}	(0 - pas de quota de t&eacute;l&eacute;versement )
+{EDITSRV27}	(HH:MM:SS)
+{EDITSRV28}	(00:00:00 - no time quota)
+{EDITSRV29}	kbit/s
+{EDITSRV30}	(0 - pas de limite)
+{EDITSRV31}	secondes
+{EDITSRV32}	D&eacute;finition prix
+{EDITSRV33}	Calcul du prix Postpaid 
+{EDITSRV34}	Trafic de t&eacute;l&eacute;chargement
+{EDITSRV35}	Trafic de t&eacute;l&eacute;versement 
+{EDITSRV36}	Dur&eacute;e en ligne 
+{EDITSRV37}	Compte mensuel
+{EDITSRV38}	Mettre &agrave; z&eacute;ro les compteurs sui la date a expir&eacute;
+{EDITSRV39}	Activer les cr&eacute;dits additionnels
+{EDITSRV40}	Taux VAT 
+{EDITSRV41}	Prix unitaire net
+{EDITSRV42}	Prix unitaire brut
+{EDITSRV43}	Prix unitaire additionnel net
+{EDITSRV44}	Prix unitaire additionnel brut
+{EDITSRV45}	VAT
+{EDITSRV46}	mode d&#146addition de la date
+{EDITSRV47}	Mettre &agrave; jour la date d&#146expiration
+{EDITSRV48}	Prolonger la date d&#146expiration
+{EDITSRV49}	Mode d&#146addition du trafic
+{EDITSRV50}	Mettre &agrave; z&eacute;ro les compteurs du trafic
+{EDITSRV51}	Additif
+{EDITSRV52}	Unit&eacute; de la date d&#146expiration
+{EDITSRV53}	Unit&eacute; du trafic du t&eacute;l&eacute;chargement
+{EDITSRV54}	Montant de base minimal
+{EDITSRV55}	x N unit&eacute; dur&eacute;e 
+{EDITSRV56}	x N unit&eacute; trafic 
+{EDITSRV57}	MB
+{EDITSRV58}	unit&eacute;(s)
+{EDITSRV59}	Des champs sont obligatoires!
+{EDITSRV60}	mettre &agrave; jour service
+{EDITSRV61}	supprimer service
+{EDITSRV62}	Priorit&eacute;
+{EDITSRV63}	Entr&eacute;e de la liste d&#146acc&egrave;s
+{EDITSRV64}	Limite trafic total 
+{EDITSRV65}	Quota total par jour
+{EDITSRV66}	(0 - pas de quota total)
+{EDITSRV67}	Unit&eacute; du trafic de t&eacute;l&eacute;versement 
+{EDITSRV68}	Unit&eacute; du trafic total
+{EDITSRV69}	Service suivant
+{EDITSRV70}	Disponible en UCP
+{EDITSRV71}	Renouveller automatiquement
+{EDITSRV72}	Montant additionnel minimal
+{EDITSRV73}	Initial
+{EDITSRV74}	Cisco policy map (DL)
+{EDITSRV75}	Cisco policy map (UL)
+{EDITSRV76}	(Cisco seulement)
+{EDITSRV77}	Unit&eacute; de la dur&eacute;e en ligne
+{EDITSRV78}	Mode d&#146addition de dur&eacute;e
+{EDITSRV79}	Mettre &agrave; jour la dur&eacute;e en ligne
+{EDITSRV80}	Prolonger la dur&eacute;e en ligne
+{EDITSRV81}	P&eacute;riodes de facturation sp&eacute;ciales
+{EDITSRV82}	editer les p&eacute;riodes sp&eacute;ciales
+{EDITSRV83}	NASs autoris&eacute;s
+{EDITSRV84}	Tout
+{EDITSRV85}	Rien
+{EDITSRV86}	Service journalier suivant
+{EDITSRV87}	P&eacute;riodes de bande passante sp&eacute;ciale
+{EDITSRV88}	Disponible pour les administrateurs
+{EDITSRV89}	Attributs clients RADIUS 
+{EDITSRV90}	Prolonger la date d&#146expiration avec correction
+{EDITSRV91}	G&eacute;n&eacute;rer le fichier de d&eacute;marrage TFTP
+{EDITSRV92}	Configuration CM avanc&eacute;e
+{EDITSRV93}	Reporter les MBs restants
+{EDITSRV94}	Unit&eacute; de trafic suppl&eacute;mentaire
+{EDITSRV95}	Ignorer l&#146adresse IP statique
+
+// Nouvelle p&eacute;riode speciale
+
+{NEWSPCPERACNT0}	Nouvelle p&eacute;riode speciale
+{NEWSPCPERACNT1}	D&eacute;but
+{NEWSPCPERACNT2}	Fin
+{NEWSPCPERACNT3}	Taux
+{NEWSPCPERACNT4}	Taux de t&eacute;l&eacute;chargement
+{NEWSPCPERACNT5}	Taux de t&eacute;l&eacute;versement 
+{NEWSPCPERACNT6}	Connexion autoris&eacute;e
+{NEWSPCPERACNT7}	oui
+{NEWSPCPERACNT8}	non
+{NEWSPCPERACNT9}	Ajouter p&eacute;riode
+{NEWSPCPERACNT10}	Retour &agrave; la liste
+{NEWSPCPERACNT11}	Lundi
+{NEWSPCPERACNT12}	Mardi
+{NEWSPCPERACNT13}	Mercredi
+{NEWSPCPERACNT14}	Jeudi
+{NEWSPCPERACNT15}	Vendredi
+{NEWSPCPERACNT16}	Samedi
+{NEWSPCPERACNT17}	Dimanche
+
+// Editer la p&eacute;riode de la facturation sp&eacute;ciale
+
+{EDITSPCPERACNT0}	Editer la p&eacute;riode de facturation sp&eacute;ciale
+{EDITSPCPERACNT1}	D&eacute;but
+{EDITSPCPERACNT2}	Fin
+{EDITSPCPERACNT3}	Taux
+{EDITSPCPERACNT4}	Taux de t&eacute;l&eacute;chargement
+{EDITSPCPERACNT5}	Taux de t&eacute;l&eacute;versement 
+{EDITSPCPERACNT6}	Connexion autoris&eacute;e
+{EDITSPCPERACNT7}	oui
+{EDITSPCPERACNT8}	non
+{EDITSPCPERACNT9}	Mettre &agrave; jour
+{EDITSPCPERACNT10}	Retour &agrave; la liste
+{EDITSPCPERACNT11}	Supprimer
+{EDITSPCPERACNT12}	Lundi
+{EDITSPCPERACNT13}	Mardi
+{EDITSPCPERACNT14}	Mercredi
+{EDITSPCPERACNT15}	Jeudi
+{EDITSPCPERACNT16}	Vendredi
+{EDITSPCPERACNT17}	Samedi
+{EDITSPCPERACNT18}	Dimanche
+
+// liste des p&eacute;riodes de facturation sp&eacute;ciales
+
+{LSTSPECPERACNT0}	P&eacute;riodes de facturation sp&eacute;ciales
+{LSTSPECPERACNT1}	Nouvelle p&eacute;riode
+{LSTSPECPERACNT2}	Action
+{LSTSPECPERACNT3}	Supprimer selectionn&eacute;
+{LSTSPECPERACNT4}	D&eacute;but
+{LSTSPECPERACNT5}	Fin
+{LSTSPECPERACNT6}	Taux
+{LSTSPECPERACNT7}	Taux de t&eacute;l&eacute;chargement
+{LSTSPECPERACNT8}	Taux de t&eacute;l&eacute;versement 
+{LSTSPECPERACNT9}	Connexion autoris&eacute;e
+{LSTSPECPERACNT10}	Editer
+{LSTSPECPERACNT11}	Lun
+{LSTSPECPERACNT12}	Mar
+{LSTSPECPERACNT13}	Mer
+{LSTSPECPERACNT14}	Jeu
+{LSTSPECPERACNT15}	Ven
+{LSTSPECPERACNT16}	Sam
+{LSTSPECPERACNT17}	Dim
+
+// liste des p&eacute;riodes de bande passante sp&eacute;ciale
+
+{LSTSPECPERBW0}		P&eacute;riodes de bande passante sp&eacute;ciale
+{LSTSPECPERBW1}		Nouvelle p&eacute;riode
+{LSTSPECPERBW2}		Action
+{LSTSPECPERBW3}		Supprimer s&eacute;l&eacute;ctionn&eacute;
+{LSTSPECPERBW4}		Editer
+{LSTSPECPERBW5}		Lun
+{LSTSPECPERBW6}		Mar
+{LSTSPECPERBW7}		Mer
+{LSTSPECPERBW8}		Jeu
+{LSTSPECPERBW9}		Ven
+{LSTSPECPERBW10}	Sam
+{LSTSPECPERBW11}	Dim
+{LSTSPECPERBW12}	D&eacute;but 
+{LSTSPECPERBW13}	Fin
+{LSTSPECPERBW14}	Taux des donn&eacute;es<br>DL/UL<br>(kbits)
+{LSTSPECPERBW15}	Limite Burst<br>DL/UL<br>(kbits)
+{LSTSPECPERBW16}	Burst threshold<br>DL/UL<br>(kbits)
+{LSTSPECPERBW17}	Burst time<br>DL/UL<br>(secondes)
+{LSTSPECPERBW18}	Priorit&eacute;
+
+// editer la p&eacute;riode de bande passante sp&eacute;ciale
+
+{EDITSPCPERBW0}		Editer la p&eacute;riode de bande passante sp&eacute;ciale
+{EDITSPCPERBW1}		Lundi
+{EDITSPCPERBW2}		Mardi
+{EDITSPCPERBW3}		Mercredi
+{EDITSPCPERBW4}		Jeudi
+{EDITSPCPERBW5}		Vendredi
+{EDITSPCPERBW6}		Samedi
+{EDITSPCPERBW7}		Dimanche
+{EDITSPCPERBW8}		D&eacute;but
+{EDITSPCPERBW9}		Fin
+{EDITSPCPERBW10}	Installer les d&eacute;bits des donn&eacute;es (DL / UL)
+{EDITSPCPERBW11}	Activer le mode burst 
+{EDITSPCPERBW12}	Limite Burst (DL / UL)
+{EDITSPCPERBW13}	Burst threshold (DL / UL)
+{EDITSPCPERBW14}	Burst time (DL / UL)
+{EDITSPCPERBW15}	Priorit&eacute;
+{EDITSPCPERBW16}	kbits
+{EDITSPCPERBW17}	Mettre &agrave; jour
+{EDITSPCPERBW18}	Retour &agrave; la liste
+{EDITSPCPERBW19}	Supprimer
+
+// Nouvelle p&eacute;riode de la bande passante sp&eacute;ciale
+
+{NEWSPCPERBW0}		Nouvelle p&eacute;riode sp&eacute;ciale
+{NEWSPCPERBW1}		Lundi
+{NEWSPCPERBW2}		Mardi
+{NEWSPCPERBW3}		Mercredi
+{NEWSPCPERBW4}		Jeudi
+{NEWSPCPERBW5}		Vendredi
+{NEWSPCPERBW6}		Samedi
+{NEWSPCPERBW7}		Dimanche
+{NEWSPCPERBW8}		D&eacute;but
+{NEWSPCPERBW9}		Fin
+{NEWSPCPERBW10}		Installer les d&eacute;bits des donn&eacute;es (DL / UL)
+{NEWSPCPERBW11}		Activer le mode burst 
+{NEWSPCPERBW12}		Limite Burst (DL / UL)
+{NEWSPCPERBW13}		Burst threshold (DL / UL)
+{NEWSPCPERBW14}		Burst time (DL / UL)
+{NEWSPCPERBW15}		Priorit&eacute;
+{NEWSPCPERBW16}		kbits
+{NEWSPCPERBW17}		secondes
+{NEWSPCPERBW18}		Ajouter p&eacute;riode
+{NEWSPCPERBW19}		Retour &agrave; la liste
+
+// ACP Editer administrateur
+
+{EDITMGR0}	Editer administrateur
+{EDITMGR1}	Nom administrateur
+{EDITMGR2}	Activer administrateur
+{EDITMGR3}	Mot de passe
+{EDITMGR4}	Confirmer le mot de passe
+{EDITMGR5}	Pr&eacute;nom
+{EDITMGR6}	Num&eacute;ro de t&eacute;l&eacute;phone
+{EDITMGR7}	Num&eacute;ro de portable
+{EDITMGR8}	Adresse
+{EDITMGR9}	Ville
+{EDITMGR10}	ZIP
+{EDITMGR11}	Commentaire
+{EDITMGR12}	(4-32 caract&egrave;res)
+{EDITMGR13}	Permissions
+{EDITMGR14}	Liste des utilisateurs
+{EDITMGR15}	Cr&eacute;er des utilisateurs
+{EDITMGR16}	Editer des utilisateurs
+{EDITMGR17}	Supprimer des utilisateurs
+{EDITMGR18}	Liste de factures
+{EDITMGR19}	Liste de toutes les factures
+{EDITMGR20}	Editer factures
+{EDITMGR21}	Email
+{EDITMGR22}	Autoriser la balance n&eacute;gative
+{EDITMGR23}	Liste des administrateurs
+{EDITMGR24}	Cr&eacute;er des administrateurs
+{EDITMGR25}	Editer des administrateurs
+{EDITMGR26}	Supprimer des administrateurs
+{EDITMGR27}	Liste des utilisateurs en ligne
+{EDITMGR28}	D&eacute;connecter les utilisateurs
+{EDITMGR29}	Fonctions de la facturation
+{EDITMGR30}	Rapport du trafic
+{EDITMGR31}	Syst&egrave;me carte & IAS
+{EDITMGR32}	Liste des services
+{EDITMGR33}	Cr&eacute;er des services
+{EDITMGR34}	Editer des services
+{EDITMGR35}	Supprimer des services
+{EDITMGR36}	V&eacute;rifier tout
+{EDITMGR37}	Effacer tout
+{EDITMGR38}	Des champs sont obligatoires!
+{EDITMGR39}	Mettre &agrave; jour administrateur
+{EDITMGR40}	Informations financi&egrave;res
+{EDITMGR41}	Balance disponible
+{EDITMGR42}	Montant
+{EDITMGR43}	Soumettre
+{EDITMGR44}	liste des factures
+{EDITMGR45}	Supprimer l&#146administrateur
+{EDITMGR46}	&ecirc;tes-vous sur d&#146ajouter des cr&eacute;dits?
+{EDITMGR47}	Nom
+{EDITMGR48}	Access all users
+{EDITMGR49}	Informations g&eacute;n&eacute;rales
+{EDITMGR50}	Changer le mot de passe
+{EDITMGR51}	Autoriser la balance n&eacute;gative
+{EDITMGR52}	Description
+{EDITMGR53}	Type de paiement
+{EDITMGR54}	Esp&egrave;ce
+{EDITMGR55}	Transfert banque
+{EDITMGR56}	Nom de la soci&eacute;t&eacute;
+{EDITMGR57}	Id VAT 
+{EDITMGR58}	Pays
+{EDITMGR59}	Gouvernorat
+{EDITMGR60}	Autoriser les prix r&eacute;duits
+{EDITMGR61}	Editer des donn&eacute;es d&#146utilisateur pr&eacute;viligi&eacute;
+{EDITMGR62}	Activer effacer
+{EDITMGR63}	Maintenir APs
+{EDITMGR64}	Rapport des connexions
+{EDITMGR65}	Afficher les totaux des factures
+
+// ACP Trouver les informations CTS 
+
+{CTSFLTR0}	Trouver les informations de la connexion
+{CTSFLTR1}	Nom d&#146utilisateur
+{CTSFLTR2}	Source IP
+{CTSFLTR3}	port
+{CTSFLTR4}	Destination IP
+{CTSFLTR5}	Protocole
+{CTSFLTR6}	De l&#146heure
+{CTSFLTR7}	De la date
+{CTSFLTR8}	A la date
+{CTSFLTR9}	Afficher le rapport
+{CTSFLTR10}	Tout
+{CTSFLTR11}	TCP
+{CTSFLTR12}	UDP
+{CTSFLTR13}	(Nom d&#146utilisateur, MAC, Num&eacute;ro de la carte)
+{CTSFLTR14}	A l&#146heure
+{CTSFLTR15}	AAAA-MM-JJ
+
+// ACP CTS rapport
+
+{CTSREP0}	Rapport de la connexion
+{CTSREP1}	Date et heure
+{CTSREP2}	Nom d&#146utilisateur
+{CTSREP3}	Source IP
+{CTSREP4}	Source port
+{CTSREP5}	Destination IP
+{CTSREP6}	Destination port
+{CTSREP7}	Protocole
+
+// ACP Rapport CTS d&eacute;taill&eacute;
+
+{DETCTSREP0}	Rapport de la connexion
+{DETCTSREP1}	Date et heure
+{DETCTSREP2}	Nom d&#146utilisateur
+{DETCTSREP3}	Source IP
+{DETCTSREP4}	Source port
+{DETCTSREP5}	Destination IP
+{DETCTSREP6}	Destination port
+{DETCTSREP7}	Protocole
+
+// ACP Nouveau format du service d&#146acc&egrave;s instantan&eacute;e
+
+{NEWIAS0}	Nouveau format du service d&#146acc&egrave;s instantan&eacute;e
+{NEWIAS1}	Nom du service d&#146acc&egrave;s instantan&eacute;e
+{NEWIAS2}	Activer IAS
+{NEWIAS3}	Prix
+{NEWIAS4}	Nom du service
+{NEWIAS5}	Expiration
+{NEWIAS6}	Limite de t&eacute;l&eacute;chargement
+{NEWIAS7}	Limite de t&eacute;l&eacute;versement 
+{NEWIAS8}	Limite totale
+{NEWIAS9}	Limite de la dur&eacute;e en ligne
+{NEWIAS10}	Expiration
+{NEWIAS11}	Dur&eacute;e disponible depuis l&#146activation du compte
+{NEWIAS12}	AAAA-MM-JJ
+{NEWIAS13}	MB
+{NEWIAS14}	Heures
+{NEWIAS15}	D&eacute;fini par la date d&#146expiration
+{NEWIAS16}	Calcul&eacute; depuis l&#146activation du compte
+{NEWIAS17}	Des champs sont obligatoires
+{NEWIAS18}	Enregistrer
+{NEWIAS19}	Utilisation simultan&eacute;e
+
+// ACP Editer le format du service d&#146acc&egrave;s instantan&eacute;e
+
+{EDITIAS0}	Editer le format du service d&#146acc&egrave;s instantan&eacute;e
+{EDITIAS1}	Nom du service d&#146acc&egrave;s instantan&eacute;e
+{EDITIAS2}	Activer IAS
+{EDITIAS3}	Prix
+{EDITIAS4}	Nom du service
+{EDITIAS5}	date d&#146expiration 
+{EDITIAS6}	Limite de t&eacute;l&eacute;chargement
+{EDITIAS7}	Limite de t&eacute;l&eacute;versement 
+{EDITIAS8}	Limite totale
+{EDITIAS9}	Limite de la dur&eacute;e en ligne
+{EDITIAS10}	Expiration
+{EDITIAS11}	Dur&eacute;e disponible depuis l&#146activation du compte
+{EDITIAS12}	AAAA-MM-JJ
+{EDITIAS13}	MB
+{EDITIAS14}	Heures
+{EDITIAS15}	D&eacute;fini par la date d&#146expiration
+{EDITIAS16}	Calcul&eacute; depuis l&#146activation du compte
+{EDITIAS17}	Des champs sont obligatoires
+{EDITIAS18}	Mettre &agrave; jour
+{EDITIAS19}	Supprimer IAS
+{EDITIAS20}	Utilisation simultan&eacute;e
+
+// ACP liste IAS
+
+{LSTIAS0}	Les formats du service d&#146acc&egrave;s instantan&eacute;e
+{LSTIAS1}	Nom IAS 
+{LSTIAS2}	Prix
+{LSTIAS3}	Nom du service
+{LSTIAS4}	limite du t&eacute;l&eacute;chargement<br>(MB)
+{LSTIAS5}	limite du t&eacute;l&eacute;versement <br>(MB)
+{LSTIAS6}	limite totale <br>(MB)
+{LSTIAS7}	limite de la dur&eacute;e en ligne
+{LSTIAS8}	Dur&eacute;e disponible
+{LSTIAS9}	Action
+{LSTIAS10}	Actif
+{LSTIAS11}	D&eacute;sactiv&eacute;
+{LSTIAS12}	Activer IAS
+{LSTIAS13}	DIAS
+{LSTIAS14}	supprimer IAS
+{LSTIAS15}	Expiration
+
+// UCP Identifiant
+
+{UCPLOGIN0}	Panneau de contr&ocirc;le d&#146utilisateur
+{UCPLOGIN1}	Nom d&#146utilisateur
+{UCPLOGIN2}	Mot de passe
+{UCPLOGIN3}	Identifiant
+{UCPLOGIN4}	Identifiant s&eacute;curis&eacute;
+{UCPLOGIN5}	Administrateur Radius - Panneau de contr&ocirc;le d&#146utilisateur
+{UCPLOGIN6}	Langage
+{UCPLOGIN7}	Oublier mon mot de passe
+
+// UCP d&eacute;connexion
+
+{UCPLOGOUT0}	Panneau de contr&ocirc;le d&#146utilisateur
+{UCPLOGOUT1}	Rediriger vers la page Identifiant ...
+{UCPLOGOUT2}	Identifiant
+{UCPLOGOUT3}	Administrateur Radius - Panneau de contr&ocirc;le d&#146utilisateur
+
+// UCP format principal
+
+{UCPMAIN0}	Page d&#146acceuil
+{UCPMAIN1}	Rapport du trafic
+{UCPMAIN2}	Liste des factures
+{UCPMAIN3}	Changer le mot de passe
+{UCPMAIN4}	Echange de ch&egrave;que
+{UCPMAIN5}	Acheter des cr&eacute;dits
+{UCPMAIN6}	service Changer 
+{UCPMAIN7}	Annuler le service changer
+{UCPMAIN8}	Logout
+{UCPMAIN9}	Nom d&#146utilisateur
+{UCPMAIN10}	Date syst&egrave;me
+{UCPMAIN11}	Version
+{UCPMAIN12}	Editer les informations personnelles
+{UCPMAIN13}	Radius Manager - User Control Panel
+
+// UCP D&eacute;tails de l&#146utilisateur
+
+{USRDET0}	D&eacute;tails de l&#146utilisateur
+{USRDET1}	informations g&eacute;n&eacute;rales 
+{USRDET2}	Nom d&#146utilisateur
+{USRDET3}	Type de compte
+{USRDET4}	Etat du compte
+{USRDET5}	Adresse IP statique
+{USRDET6}	Adresses MAC authoris&eacute;es
+{USRDET7}	authentification MAC 
+{USRDET8}	Cr&eacute;dit
+{USRDET9}	Donn&eacute;es personnelles
+{USRDET10}	Soci&eacute;t&eacute;
+{USRDET11}	T&eacute;l&eacute;phone
+{USRDET12}	T&eacute;l&eacute;phone portable
+{USRDET13}	Adresse
+{USRDET14}	Ville
+{USRDET15}	ZIP
+{USRDET16}	Id VAT 
+{USRDET17}	Donn&eacute;es du service
+{USRDET18}	Service active
+{USRDET19}	Type du service
+{USRDET20}	D&eacute;bit du t&eacute;l&eacute;chargement
+{USRDET21}	D&eacute;bit de t&eacute;l&eacute;versement 
+{USRDET22}	Service changer est pr&eacute;vu &agrave;
+{USRDET23}	nom du service pr&eacute;vu
+{USRDET24}	Limites et quotas
+{USRDET25}	t&eacute;l&eacute;chargement disponible
+{USRDET26}	t&eacute;l&eacute;versement disponible
+{USRDET27}	le compte expire
+{USRDET28}	Dur&eacute;e en ligne disponible
+{USRDET29}	Quota de t&eacute;l&eacute;chargement d&#146aujourd&#146hui
+{USRDET30}	Quota de t&eacute;l&eacute;versement d&#146aujourd&#146hui
+{USRDET31}	Quota de la dur&eacute;e d&#146aujourd&#146hui
+{USRDET32}	Trafic total disponible
+{USRDET33}	Quota du total d&#146aujourd&#146hui
+{USRDET34}	Pr&eacute;nom
+{USRDET35}	Nom
+{USRDET36}	Pays
+{USRDET37}	Gouvernorat
+{USRDET38}	Email
+{USRDET39}	D&eacute;tails WiFi 
+{USRDET40}	Point d&#146acc&agrave;s
+{USRDET41}	Niveau du signal
+{USRDET42}	SNR
+{USRDET43}	CCQ
+
+// UCP Confirmer le paiement interne
+
+{CFMINTPM0}	Confirmer le paiement interne
+{CFMINTPM1}	Le montant suivant sera d&eacute;duit de votre caution
+{CFMINTPM2}	Prix total
+{CFMINTPM3}	Terminer
+
+// paiement Paypal Website Pro
+
+{PPCC0}		Paiement carte cr&eacute;dit PayPal 
+{PPCC1}		Propri&eacute;taire de la carte
+{PPCC2}		Pr&eacute;nom
+{PPCC3}		Nom
+{PPCC4}		Type de carte
+{PPCC5}		Num&eacute;ro de la carte
+{PPCC6}		Date d&#146expiration 
+{PPCC7}		Card verification number
+{PPCC8}		Adresse de facturation
+{PPCC9}		Adresse 1
+{PPCC10}	Adresse 2
+{PPCC11}	Ville
+{PPCC12}	Gouvernorat
+{PPCC13}	ZIP
+{PPCC14}	Pays
+{PPCC15}	Prix total
+{PPCC16}	optionnel
+{PPCC17}	5 ou 9 digits
+{PPCC18}	Soumettre
+{PPCC19}	Num&eacute;ro
+{PPCC20}	(seulement pour Switch/Maestro, Solo)
+
+// Erreur PayPal API 
+
+{PPAPIERR0}	Erreur PayPal 
+{PPAPIERR1}	la passerelle de paiement a signal&eacute; un probl&egrave;me
+{PPAPIERR2}	Num&eacute;ro d&#146erreur
+{PPAPIERR3}	Message courte
+{PPAPIERR4}	Message Longue 
+
+// D&eacute;tails de v&eacute;rification PayPal 
+
+{PPEXPCD0}	D&eacute;tails de v&eacute;rification PayPal 
+{PPEXPCD1}	Vous &ecirc;tes sur le point de payer le montant suivant
+{PPEXPCD2}	Prix total
+{PPEXPCD3}	Adresse d&#146exp&eacute;dition
+{PPEXPCD4}	Nom complet
+{PPEXPCD5}	Rue 1
+{PPEXPCD6}	Rue 2
+{PPEXPCD7}	Ville
+{PPEXPCD8}	Gouvernorat
+{PPEXPCD9}	ZIP
+{PPEXPCD10}	Pays
+{PPEXPCD11}	Soumettre
+
+// UCP Paypal Website Payments Standard redirection
+
+{PPSTDRED0}	Rediriger...
+{PPSTDRED1}	Cliquer sur le bouton en bas si vous n&#146&ecirc;tes pas redirig&eacute; vers PayPal dans 5 secondes
+
+// UCP editer un utilisateur
+
+{UCPEDITUSR0}	Editer les donn&eacute;es du compte
+{UCPEDITUSR1}	Pr&eacute;nom
+{UCPEDITUSR2}	Nom
+{UCPEDITUSR3}	Adresse
+{UCPEDITUSR4}	Ville
+{UCPEDITUSR5}	ZIP
+{UCPEDITUSR6}	Pays
+{UCPEDITUSR7}	Gouvernorat
+{UCPEDITUSR8}	T&eacute;l&eacute;phone
+{UCPEDITUSR9}	Portable
+{UCPEDITUSR10}	Email
+{UCPEDITUSR11}	Soci&eacute;t&eacute;
+{UCPEDITUSR12}	Id VAT 
+{UCPEDITUSR13}	Des champs sont obligatoires!
+{UCPEDITUSR14}	Soumettre
+
+// REG New user main
+
+{NUSRMAIN0}	Date syst&egrave;me
+{NUSRMAIN1}	Version
+{NUSRMAIN2}	Administrateur Radius - Nouvelle inscription d&#146un compte
+
+// REG New user registration form
+
+{NUSRREG0}	Cr&eacute;er un compte
+{NUSRREG1}	Nom d&#146utilisateur
+{NUSRREG2}	Mot de passe
+{NUSRREG3}	Confirmer le mot de passe
+{NUSRREG4}	P&eacute;nom
+{NUSRREG5}	Nom
+{NUSRREG6}	Adresse
+{NUSRREG7}	Ville
+{NUSRREG8}	ZIP
+{NUSRREG9}	Pays
+{NUSRREG10}	Gouvernorat ou province
+{NUSRREG11}	Num&eacute;ro de t&eacute;l&eacute;phone
+{NUSRREG12}	Num&eacute;ro de portable
+{NUSRREG13}	Adresse Email 
+{NUSRREG14}	Service pr&eacute;pay&eacute; initial
+{NUSRREG15}	(4-32 caract&egrave;res)
+{NUSRREG16}	(4-32 caract&egrave;res)
+{NUSRREG17}	Cr&eacute;er un compte
+{NUSRREG18}	Des champs sont obligatoires!
+{NUSRREG19}	J&#146accepte les Termes & les Conditions
+{NUSRREG20}	Num&eacute;ros seulemement. Exemple: 496548156875
+{NUSRREG21}	Num&eacute;ros seulemement. Exemple: 495427436785
+{NUSRREG22}	Langage
+{NUSRREG23}	VAT ID
+
+// REG nouveau compte cr&eacute;e
+
+{USRCRTD0}	Compte cr&eacute;e
+{USRCRTD1}	Votre compte a &eacute;t&eacute; cr&eacute;e
+{USRCRTD2}	Cliquez ici pour acc&eacute;der au panneau de contr&ocirc;le utilisateur
+
+// REG nouveau utilisateur cr&eacute;e
+
+{BUYIAS0}	Administrateur Radius - Achat des services d&#146acc&egrave;s instantan&eacute;
+{BUYIAS1}	Avez-vous besoin d&#146un acc&egrave;s instantan&eacute;e sans inscription?
+{BUYIAS2}	Langage
+
+// liste IAS 
+
+{IASLIST0}	Nom du service
+{IASLIST1}	Prix
+
+// IAS S&eacute;lectionner le mode de paiement
+
+{IASSPM0}	S&eacute;lectionner le mode de paiement
+{IASSPM1}	Vous &ecirc;tes sur le point d&#146acheter le service d&#146acc&egrave;s courant
+{IASSPM2}	Nom du service
+{IASSPM3}	Prix total
+{IASSPM4}	Modes de paiement disponibles
+{IASSPM5}	Carte cr&eacute;dit
+{IASSPM6}	PayPal
+{IASSPM7}	Suivant >
+{IASSPM8}	Adresse Email 
+{IASSPM9}	Num&eacute;ro du portable
+{IASSPM10}	Num&eacute;ros seulement. Exemple: 495427436785
+{IASSPM11}	Des champs sont obligatoires!
+
+// IAS D&eacute;tails de v&eacute;rification 
+
+{IASEXPCD0}	D&eacute;tails de v&eacute;rification PayPal 
+{IASEXPCD1}	Vous &ecirc;tes sur le point de payer le montant suivant
+{IASEXPCD2}	Rix total
+{IASEXPCD3}	Adresse d&#146exp&eacute;dition
+{IASEXPCD4}	Nom complet
+{IASEXPCD5}	Rue 1
+{IASEXPCD6}	Rue 2
+{IASEXPCD7}	Ville
+{IASEXPCD8}	Gouvernorat
+{IASEXPCD9}	ZIP
+{IASEXPCD10}	Pays
+{IASEXPCD11}	Soumettre
+
+// IAS buy main
+
+{PIASMAIN0}	Radius Manager - Achat service d&#146acc&agrave;s instantan&eacute;
+{PIASMAIN1}	Date syst&egrave;me
+{PIASMAIN2}	Version
+
+// ACP liste syslog
+
+{SYSLOG0}	Syst&egrave;me log
+{SYSLOG1}	Heure et date
+{SYSLOG2}	Nom
+{SYSLOG3}	Adresse IP 
+{SYSLOG4}	Description des &eacute;v&eacute;nements
+{SYSLOG5}	Donn&eacute;es suppl&eacute;m&eacute;ntaires
+
+// ACP mass email
+
+{MASSMAIL0}	Evoyer un email pour tous les utilisateurs
+{MASSMAIL1}	Envoy&eacute; &agrave; 
+{MASSMAIL2}	Pr&eacute;visualiser l&#146utilisateur seulement
+{MASSMAIL3}	Tous les utilisateurs
+{MASSMAIL4}	Sujet
+{MASSMAIL5}	Message
+{MASSMAIL6}	Onglets autoris&eacute;s: {FIRSTNAME}, {LASTNAME}
+{MASSMAIL7}	Envoyer maintenant
+
+// UCP, IAS Confirm Netcash payment
+
+{PAYNETCASH0}	Lancer le paiement par carte cr&eacute;dit
+{PAYNETCASH1}	Lancer le paiement par carte cr&eacute;dit
+{PAYNETCASH2}	Produit
+{PAYNETCASH3}	Quantit&eacute;
+{PAYNETCASH4}	Prix total
+{PAYNETCASH5}	Suivant >
+
+// UCP, IAS confirmer le paiement 2CO 
+
+{PAY2CO0}	Lancer le paiement par carte cr&eacute;dit
+{PAY2CO1}	Lancer le paiement par carte cr&eacute;dit
+{PAY2CO2}	Produit
+{PAY2CO3}	Quantit&eacute;
+{PAY2CO4}	Prix Total 
+{PAY2CO5}	Suivant >
+
+// UCP Echec paiement
+
+{PMFAILURE0}	Echec transaction 
+{PMFAILURE1}	Impossible de r&eacute;aliser la transaction
+{PMFAILURE2}	Ref&eacute;rence
+{PMFAILURE3}	R&eacute;ponse
+{PMFAILURE4}	Description
+
+// UCP Transaction r&eacute;ussie
+
+{PMSUCUCP0}	Transaction r&eacute;ussie
+{PMSUCUCP1}	D&eacute;tails de la transaction 
+{PMSUCUCP2}	R&eacute;ponse passerelle
+{PMSUCUCP3}	R&eacute;ference paiement
+{PMSUCUCP4}	Prix total
+{PMSUCUCP5}	Merci pour le paiement!
+{PMSUCUCP6}	Afficher la facture imprimable
+
+// IAS Transaction r&eacute;ussie
+
+{PMSUCIAS0}	Transaction r&eacute;ussie
+{PMSUCIAS1}	D&eacute;tails de la transaction 
+{PMSUCIAS2}	R&eacute;ponse passerelle
+{PMSUCIAS3}	R&eacute;ference de paiement
+{PMSUCIAS4}	Montant
+{PMSUCIAS5}	Enregistrer le nom d&#146utilisateur et le mot de passe suivants
+{PMSUCIAS6}	Nom d&#146utilisateur
+{PMSUCIAS7}	Mot de passe
+{PMSUCIAS8}	Afficher la facture imprimable
+{PMSUCIAS9}	Merci pour le paiement!
+{PMSUCIAS10}	Identifiant Hotspot 
+{PMSUCIAS11}	Panneau de contr&ocirc;le d&#146utilisateur
+
+// authorize.net get CC data
+
+{ANETCC0}	Paiement carte cr&eacute;dit Authorize.net 
+{ANETCC1}	Type de carte
+{ANETCC2}	Num&eacute;ro de la carte
+{ANETCC3}	Date d&#146expiration
+{ANETCC4}	Card verification number
+{ANETCC5}	Pr&eacute;nom
+{ANETCC6}	Nom
+{ANETCC7}	Adresse
+{ANETCC8}	Ville
+{ANETCC9}	ZIP
+{ANETCC10}	Pays
+{ANETCC11}	Gouvernorat
+{ANETCC12}	Prix total
+{ANETCC13}	Soumettre
+{ANETCC14}	CCV
+
+// UCP verify self registered account
+
+{VERIFYACC0}	V&eacute;rifier le compte
+{VERIFYACC1}	Code de v&eacute;rification
+{VERIFYACC2}	Des champs sont obligatoires!
+{VERIFYACC3}	Soumettre
+
+// UCP send card verification code in SMS
+
+{VERIFYCARD0}	Envoyer le code de v&eacute;rification par SMS
+{VERIFYCARD1}	Num&eacute;ro de portable
+{VERIFYCARD2}	En soumettant ce forme, le syst&egrave;me enverra un nouveau code par SMS
+{VERIFYCARD3}	Saisir votre num&eacute;ro de portable en format international 
+{VERIFYCARD4}	Exemple: 0049112222222
+{VERIFYCARD5}	Envoyer un SMS maintenant
+
+// UCP Saisir le code de v&eacute;rification
+
+{VERCARDCODE0}	Saisir le code de v&eacute;rification
+{VERCARDCODE1}	Saisir le code de v&eacute;rification que nous avions envoy&eacute; &agrave; votre num&eacute;ro de portable
+{VERCARDCODE2}	Code de v&eacute;rification
+{VERCARDCODE3}	Soyez s&ucirc;r en saisissant le code de v&eacute;rification en format appropri&eacute;
+{VERCARDCODE4}	Soumettre
+
+// Info window
+
+{INFO0}		Informations syst&egrave;me 
+
+// Password recovery main template
+
+{PASSWDMAIN0}	Date
+{PASSWDMAIN1}	Version
+{PASSWDMAIN2}	Radius Manager - Password recovery
+
+// Password recovery get data
+
+{PASSWDREC0}	R&eacute;cup&eacute;ration du mot de passe
+{PASSWDREC1}	Envoyer un nouveau mot de passe &agrave;
+{PASSWDREC2}	adresse Email 
+{PASSWDREC3}	Num&eacute;ro du portable (SMS)
+{PASSWDREC4}	Adresse Email 
+{PASSWDREC5}	Num&eacute;ro du portable
+{PASSWDREC6}	Num&eacute;ros seulement. Exemple: 495427436785
+{PASSWDREC7}	Soumettre
+
+// Password recovery enter SMS verification code
+
+{PASSWDGETSMS0}	V&eacute;rifier le nouveau mot de passe
+{PASSWDGETSMS1}	Code d&#146activation du mot de passe
+{PASSWDGETSMS2}	Des champs sont obligatoires!
+{PASSWDGETSMS3}	Soumettre
+{PASSWDGETSMS4}	V&eacute;rifier votre portable pour le code d&#146activation reçu par SMS
+
+// menu items
+
+{MENU00}	Syst&egrave;me
+{MENU0000}	Accueil
+{MENU0001}	Param&egrave;tres syst&egrave;me
+{MENU0002}	D&eacute;connecter
+
+{MENU01}	Utilisateurs
+{MENU0100}	Liste des utilisateurs
+{MENU0101}	Trouver des utilisateurs
+{MENU0102}	Nouveau utilisateur
+{MENU0103}	Liste des groupes d&#146utilisateurs
+{MENU0104}	Nouveau groupe d&#146utilisateurs
+
+{MENU02}	Services
+{MENU0200}	Liste des services
+{MENU0201}	Nouveau service
+{MENU0202}	Changements pr&eacute;vues
+{MENU0203}	Historique du service changement 
+
+{MENU03}	Administrateurs
+{MENU0300}	Liste des administrateurs
+{MENU0301}	Nouveau administrateur
+
+{MENU04}	NAS
+{MENU0400}	Liste NASs
+{MENU0401}	Nouveau NAS
+
+{MENU05}	AP
+{MENU0500}	Liste des points d&#146acc&agrave;s
+{MENU0501}	Nouveau point d&#146acc&agrave;s
+
+{MENU06}	CMTS
+{MENU0600}	Liste CMTS
+{MENU0601}	Nouveau CMTS
+
+{MENU07}	IP pools
+{MENU0700}	Liste de pools 
+{MENU0701}	Nouveau pool
+ 
+{MENU08}	Financiers
+{MENU0800}	Rechercher des factures
+{MENU0801}	G&eacute;n&eacute;rer des factures postpay&eacute;es
+
+{MENU09}	Syst&agrave;me carte
+{MENU0900}	S&eacute;ries de liste des cartes
+{MENU0901}	Liste des carte pr&eacute;pay&eacute;es classique
+{MENU0902}	Liste des cartes de recharge
+{MENU0903}	Rechercher des cartes de recharge
+{MENU0904}	G&eacute;n&eacute;rer des cartes
+{MENU0905}	Statistiques carte
+
+{MENU10}	IAS
+{MENU1000}	Liste des utilisateurs IAS 
+{MENU1001}	Liste des formats IAS 
+{MENU1002}	Nouveau format IAS 
+
+{MENU11}	Rapports
+{MENU1100}	Utilisateurs RADIUS en ligne
+{MENU1101}	Modems de câble enregistr&eacute;
+{MENU1102}	Rapport du trafic
+{MENU1103}	Trouver des donn&eacute;es du trafic
+{MENU1104}	Relev&eacute; du trafic
+{MENU1105}	Rapport de la connexion
+{MENU1106}	Derni&agrave;res &eacute;v&eacute;nements syslog 
+{MENU1107}	Parcourir syslog
+{MENU1108}	Informations syst&egrave;me
+{MENU1109}	Statistiques du syst&egrave;me 
+
+{MENU12}	Outils
+{MENU1200}	D&eacute;marrer le serveur RADIUS 
+{MENU1201}	Arr&ecirc;ter le serveur RADIUS server
+{MENU1202}	Red&eacute;marrer le serveur RADIUS 
+{MENU1203}	Envoyer un email pour tous les utilisateurs
+{MENU1204}	Rebuild clients.conf
+{MENU1205}	D&eacute;marrer le serveur DHCP 
+{MENU1206}	Arrêter le serveur DHCP 
+{MENU1207}	Red&eacute;marrer le serveur DHCP 
+{MENU1208}	Rebuild dhcpd.conf
+
+// fin

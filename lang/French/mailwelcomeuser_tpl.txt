@@ -1,0 +1,6 @@
+Bonjour {USERNAME}!
+
+Votre compte a &eacute;t&eacute; enregistr&eacute; avec succ&egrave;s.
+
+Cordialement,
+L'administrateur

@@ -1,0 +1,6 @@
+Cher {USERNAME}!
+
+Votre nouveau service a &eacute;t&eacute; activ&eacute;: {NEWSRV}
+
+Cordialement,
+L'administrateur
